@@ -10,3 +10,4 @@ func _on_area_3d_input_event(camera: Node, event: InputEvent, event_position: Ve
 				dada.doortoggle('l')
 			elif lorr == 1:
 				dada.doortoggle('r')
+#making thsi line to commit like and add changes n all 
