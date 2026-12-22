@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://bg7522laaan3k"]
+
+[ext_resource type="Script" uid="uid://c0yn4wc3b6ac5" path="res://button.gd" id="1_r04n3"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_0vvm8"]
+data = PackedVector3Array(-0.35, -0.35, 0.22381592, -0.35, -0.35, -0.22381592, -0.35, 0.35, -0.22381592, 0.35, -0.35, -0.22381592, -0.35, -0.35, -0.22381592, -0.35, -0.35, 0.22381592, -0.35, 0.35, -0.22381592, -0.35, -0.35, -0.22381592, 0.35, -0.35, -0.22381592, -0.35, 0.35, -0.22381592, -0.35, 0.35, 0.22381592, -0.35, -0.35, 0.22381592, -0.35, -0.35, 0.22381592, -0.35, 0.35, 0.22381592, 0.35, 0.35, 0.22381592, 0.35, 0.35, 0.22381592, -0.35, 0.35, 0.22381592, -0.35, 0.35, -0.22381592, -0.35, -0.35, 0.22381592, 0.35, -0.35, 0.22381592, 0.35, -0.35, -0.22381592, 0.35, 0.35, 0.22381592, 0.35, -0.35, 0.22381592, -0.35, -0.35, 0.22381592, 0.35, -0.35, -0.22381592, 0.35, -0.35, 0.22381592, 0.35, 0.35, 0.22381592, 0.35, -0.35, -0.22381592, 0.35, 0.35, -0.22381592, -0.35, 0.35, -0.22381592, -0.35, 0.35, -0.22381592, 0.35, 0.35, -0.22381592, 0.35, 0.35, 0.22381592, 0.35, 0.35, 0.22381592, 0.35, 0.35, -0.22381592, 0.35, -0.35, -0.22381592)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ifeun"]
+albedo_color = Color(0.33973467, 6.226916e-07, 1.0829419e-07, 0.9647059)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1x3kl"]
+albedo_color = Color(0.67481464, 0.67481464, 0.6748146, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_r04n3"]
+data = PackedVector3Array(-0.35, -0.35, 0.22381592, -0.35, -0.35, -0.22381592, -0.35, 0.35, -0.22381592, 0.35, -0.35, -0.22381592, -0.35, -0.35, -0.22381592, -0.35, -0.35, 0.22381592, -0.35, 0.35, -0.22381592, -0.35, -0.35, -0.22381592, 0.35, -0.35, -0.22381592, -0.35, 0.35, -0.22381592, -0.35, 0.35, 0.22381592, -0.35, -0.35, 0.22381592, -0.35, -0.35, 0.22381592, -0.35, 0.35, 0.22381592, 0.35, 0.35, 0.22381592, 0.35, 0.35, 0.22381592, -0.35, 0.35, 0.22381592, -0.35, 0.35, -0.22381592, -0.35, -0.35, 0.22381592, 0.35, -0.35, 0.22381592, 0.35, -0.35, -0.22381592, 0.35, 0.35, 0.22381592, 0.35, -0.35, 0.22381592, -0.35, -0.35, 0.22381592, 0.35, -0.35, -0.22381592, 0.35, -0.35, 0.22381592, 0.35, 0.35, 0.22381592, 0.35, -0.35, -0.22381592, 0.35, 0.35, -0.22381592, -0.35, 0.35, -0.22381592, -0.35, 0.35, -0.22381592, 0.35, 0.35, -0.22381592, 0.35, 0.35, 0.22381592, 0.35, 0.35, 0.22381592, 0.35, 0.35, -0.22381592, 0.35, -0.35, -0.22381592)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r3nmj"]
+albedo_color = Color(0.12225223, 0.12225223, 0.12225223, 1)
+
+[node name="button" type="Node3D" unique_id=1230420557]
+script = ExtResource("1_r04n3")
+
+[node name="door" type="Node3D" parent="." unique_id=1226807284]
+
+[node name="Area3D" type="Area3D" parent="door" unique_id=1690321761]
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="door/Area3D" unique_id=1380751386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.085)
+shape = SubResource("ConcavePolygonShape3D_0vvm8")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="door" unique_id=552811354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.085)
+size = Vector3(0.7, 0.7, 0.44763184)
+material = SubResource("StandardMaterial3D_ifeun")
+
+[node name="light" type="Node3D" parent="." unique_id=359156791]
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="light" unique_id=926626302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0.085)
+size = Vector3(0.7, 0.7, 0.44763184)
+material = SubResource("StandardMaterial3D_1x3kl")
+
+[node name="Area3D" type="Area3D" parent="light" unique_id=880589181]
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="light/Area3D" unique_id=508336091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0.085)
+shape = SubResource("ConcavePolygonShape3D_r04n3")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=424699383]
+size = Vector3(1, 2, 0.336)
+material = SubResource("StandardMaterial3D_r3nmj")
+
+[connection signal="input_event" from="door/Area3D" to="." method="_on_area_3d_input_event"]
