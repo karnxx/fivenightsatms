@@ -51,3 +51,5 @@ size = Vector3(1, 2, 0.336)
 material = SubResource("StandardMaterial3D_r3nmj")
 
 [connection signal="input_event" from="door/Area3D" to="." method="_on_area_3d_input_event"]
+[connection signal="input_event" from="light/Area3D" to="." method="_on_area_3d_input_event2"]
+[connection signal="mouse_exited" from="light/Area3D" to="." method="_on_area_3d_mouse_exited"]

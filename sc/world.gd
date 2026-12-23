@@ -3,7 +3,7 @@ extends Node3D
 var leftdoor = false
 var rightdoor = false
 
-var leftlight = true
+var leftlight = false
 var rightlight = false
 
 func _process(delta: float) -> void:

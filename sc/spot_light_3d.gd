@@ -1,8 +1,6 @@
 extends SpotLight3D
 
 
-
-
 func _on_timer_timeout() -> void:
 	var rand = randf()
 	if rand < 0.3:

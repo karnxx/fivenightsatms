@@ -838,7 +838,6 @@ mesh = SubResource("ArrayMesh_3ea01")
 
 [node name="ceiling" type="MeshInstance3D" parent="untitled2" unique_id=1462769831]
 transform = Transform3D(0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0)
-visible = false
 mesh = SubResource("ArrayMesh_k86tw")
 
 [node name="floor" type="MeshInstance3D" parent="untitled2" unique_id=1971986491]
@@ -859,7 +858,6 @@ mesh = SubResource("ArrayMesh_67bvu")
 
 [node name="left_door" type="MeshInstance3D" parent="untitled2" unique_id=1690250460]
 transform = Transform3D(0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0)
-visible = false
 mesh = SubResource("ArrayMesh_ql5bb")
 
 [node name="right_wall" type="MeshInstance3D" parent="untitled2" unique_id=705426328]
@@ -868,7 +866,6 @@ mesh = SubResource("ArrayMesh_v2qfi")
 
 [node name="right_door" type="MeshInstance3D" parent="untitled2" unique_id=465058302]
 transform = Transform3D(0.009688141, 0, 0, 0, 0.009688141, 0, 0, 0, 0.009688141, 0, 0, 0)
-visible = false
 mesh = SubResource("ArrayMesh_p3ewo")
 
 [node name="Body16" type="MeshInstance3D" parent="untitled2" unique_id=246415620]
@@ -889,7 +886,6 @@ mesh = SubResource("ArrayMesh_4xqcg")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="untitled2" unique_id=920224910]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7618404, 2.134585, 0)
-visible = false
 size = Vector3(6.8928223, 0.049926758, 5.8652344)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=34083238]
@@ -1009,6 +1005,11 @@ spot_angle = 76.67237
 [node name="button" parent="." unique_id=1230420557 node_paths=PackedStringArray("dada") instance=ExtResource("20_aexmv")]
 transform = Transform3D(0.034492515, 0, 0.17666428, 0, 0.18, 0, -0.17666428, 0, 0.034492515, -1.0432115, 1.1601563, -0.39324743)
 dada = NodePath("..")
+
+[node name="button2" parent="." unique_id=1573641544 node_paths=PackedStringArray("dada") instance=ExtResource("20_aexmv")]
+transform = Transform3D(0.02569202, 0, -0.17815703, 0, 0.18000002, 0, 0.17815703, 0, 0.02569202, 1.0455337, 1.1601563, -0.40044957)
+dada = NodePath("..")
+lorr = 1
 
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
 
