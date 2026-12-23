@@ -6,8 +6,23 @@ var cur = 0
 var maxcaccel = 0.02
 var curaccel = 0
 
+var curmoncam
+
+var dada
+
+var cammode = false
+
+func _ready() -> void:
+	$Camera3D.make_current()
+
 func _process(delta: float) -> void:
+	if get_parent().name == "world":
+		dada = get_parent()
 	camaccel()
+	if cammode == false:
+		$Camera3D.make_current()
+	if cammode == true:
+		dada.plrmoncam.make_current()
 	cam_upds(delta)
 
 func camaccel():
@@ -30,3 +45,6 @@ func cam_upds(delta):
 	elif cur > deg_to_rad(min):
 		cur = deg_to_rad(min)
 	$Camera3D.rotation.y = move_toward($Camera3D.rotation.y, cur, delta)
+
+func _on_panel_mouse_entered() -> void:
+	cammode = !cammode

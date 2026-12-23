@@ -21,9 +21,6 @@
 [ext_resource type="Texture2D" uid="uid://bi7f1ucqdyid2" path="res://icon.svg" id="15_p04tk"]
 [ext_resource type="PackedScene" uid="uid://bg7522laaan3k" path="res://button.tscn" id="20_aexmv"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_1x3kl"]
-size = Vector3(7.079834, 0.068603516, 4.791992)
-
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_u84eb"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -588,106 +585,6 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_2rekd")
 
-[sub_resource type="Animation" id="Animation_ioii6"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("untitled2/right_door:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector3(0, 0, 0)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("untitled2/left_door:position")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector3(0, 0, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_ybv55"]
-resource_name = "left_door_close"
-length = 0.33
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("untitled2/left_door:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.33),
-"transitions": PackedFloat32Array(1, 0.002577165),
-"update": 0,
-"values": [Vector3(0, 2.085, 0), Vector3(0, 0, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_5xmmo"]
-resource_name = "left_door_open"
-length = 0.33
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("untitled2/left_door:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.33),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector3(0, 0, 0), Vector3(0, 2.085, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_q0sqe"]
-resource_name = "right_door_close"
-length = 0.33
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("untitled2/right_door:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.33),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector3(0, 1.9301925, 0), Vector3(0, 0, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_4xyih"]
-resource_name = "right_door_open"
-length = 0.33333334
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("untitled2/right_door:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.33333334),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector3(0, 0, 0), Vector3(0, 1.7665235, 0)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_rv8n3"]
-_data = {
-&"RESET": SubResource("Animation_ioii6"),
-&"left_door_close": SubResource("Animation_ybv55"),
-&"left_door_open": SubResource("Animation_5xmmo"),
-&"right_door_close": SubResource("Animation_q0sqe"),
-&"right_door_open": SubResource("Animation_4xyih")
-}
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_73nnj"]
 resource_name = "cobwebs"
 transparency = 4
@@ -800,13 +697,108 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_o6d61")
 
+[sub_resource type="Animation" id="Animation_ioii6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("untitled2/right_door:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("untitled2/left_door:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ybv55"]
+resource_name = "left_door_close"
+length = 0.33
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("untitled2/left_door:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33),
+"transitions": PackedFloat32Array(1, 0.002577165),
+"update": 0,
+"values": [Vector3(0, 2.085, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5xmmo"]
+resource_name = "left_door_open"
+length = 0.33
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("untitled2/left_door:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 2.085, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_q0sqe"]
+resource_name = "right_door_close"
+length = 0.33
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("untitled2/right_door:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 1.9301925, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4xyih"]
+resource_name = "right_door_open"
+length = 0.33333334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("untitled2/right_door:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 1.7665235, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rv8n3"]
+_data = {
+&"RESET": SubResource("Animation_ioii6"),
+&"left_door_close": SubResource("Animation_ybv55"),
+&"left_door_open": SubResource("Animation_5xmmo"),
+&"right_door_close": SubResource("Animation_q0sqe"),
+&"right_door_open": SubResource("Animation_4xyih")
+}
+
 [node name="world" type="Node3D" unique_id=139572318]
 script = ExtResource("1_ioii6")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=917782541]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.9033203)
-visible = false
-mesh = SubResource("BoxMesh_1x3kl")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2000107277]
 environment = SubResource("Environment_13rsh")
@@ -816,6 +808,19 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5589709, 0)
 
 [node name="Camera3D" parent="plr" index="0" unique_id=442319799]
 transform = Transform3D(0.93969256, 0, -0.3420201, 0, 1, 0, 0.3420201, 0, 0.93969256, 0, 0.6592412, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="plr" unique_id=1022793302]
+
+[node name="Panel" type="Panel" parent="plr/CanvasLayer" unique_id=1892816639]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 502.0
+offset_top = -81.0
+offset_right = -502.0
+grow_horizontal = 2
+grow_vertical = 0
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=85250151]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.987, -1.127)
@@ -888,17 +893,81 @@ mesh = SubResource("ArrayMesh_4xqcg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7618404, 2.134585, 0)
 size = Vector3(6.8928223, 0.049926758, 5.8652344)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=34083238]
-libraries/ = SubResource("AnimationLibrary_rv8n3")
+[node name="monitors" parent="untitled2" unique_id=1581252439 instance=ExtResource("11_q0sqe")]
+transform = Transform3D(0.97087383, 0, 0, 0, 0.97087383, 0, 0, 0, 0.97087383, 2.9225705, 0.51044357, -0.89429283)
 
-[node name="monitors" parent="." unique_id=1581252439 instance=ExtResource("11_q0sqe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2134018, 0.52575684, -3.1209717)
-
-[node name="Cube_001" parent="monitors" index="0" unique_id=1592353478]
+[node name="Cube_001" parent="untitled2/monitors" index="0" unique_id=1592353478]
 transform = Transform3D(-1.062576e-07, -0.7450942, 0.2197502, 0.66, -1.228422e-07, 0, 1.647784e-08, 0.11554508, 1.4170624, -2.5535557, 0.3673907, 1.2872863)
 
-[node name="Cube_002" parent="monitors" index="1" unique_id=61931830]
+[node name="Cube_002" parent="untitled2/monitors" index="1" unique_id=61931830]
 transform = Transform3D(-6.0540586e-08, -0.58039576, -0.25073674, 0.5207989, -7.0952545e-08, 0, -1.3757522e-08, -0.13189182, 1.1033783, -2.7637072, 0.34733176, 1.1381129)
+
+[node name="CrumpledPaper" parent="untitled2" unique_id=945208181 instance=ExtResource("12_4xyih")]
+transform = Transform3D(0.09708738, 0, 0, 0, 0.09708738, 0, 0, 0, 0.09708738, 0.39272076, 0.7890402, 0.601882)
+
+[node name="Cobwebs" type="Node3D" parent="untitled2" unique_id=2080791657]
+transform = Transform3D(0.97087383, 0, 0, 0, 0.97087383, 0, 0, 0, 0.97087383, 4.2263117, 0, -0.1655705)
+
+[node name="Sketchfab_model" type="Node3D" parent="untitled2/Cobwebs" unique_id=1598955280]
+transform = Transform3D(1, 0, 0, 0, 2.220446e-16, 1, 0, -1, 2.220446e-16, 0, 0, 0)
+
+[node name="a4705601e6e04399a2a92c7cbda14e95_fbx" type="Node3D" parent="untitled2/Cobwebs/Sketchfab_model" unique_id=1154345672]
+transform = Transform3D(0.01, 0, 0, 0, 0, -0.01, 0, 0.01, 0, 0, 0, 0)
+
+[node name="RootNode" type="Node3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx" unique_id=303544775]
+
+[node name="cobweb_001" type="Node3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode" unique_id=813621211]
+transform = Transform3D(-49.99904, 6.775544e-09, -0.30929193, 0.30929193, 2.1889073e-06, -49.99904, 6.7757364e-09, -50.000008, -2.188908e-06, -294.62683, 68.880394, 24.214096)
+
+[node name="cobweb_001_cobwebs_0" type="MeshInstance3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode/cobweb_001" unique_id=1396774961]
+mesh = SubResource("ArrayMesh_k5myu")
+
+[node name="cobweb_004" type="Node3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode" unique_id=1591342431]
+transform = Transform3D(-15.901366, -77.280136, 34.306683, -8.847394, -33.195686, -78.878334, 84.088585, -18.10656, -1.8117175, -330.6741, 215.15413, 57.203217)
+
+[node name="cobweb_004_cobwebs_0" type="MeshInstance3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode/cobweb_004" unique_id=672283158]
+transform = Transform3D(1.0000007, 3.7252903e-09, 0, 0, 1.0000002, -1.8626451e-09, 4.4703484e-08, -3.213063e-08, 1, 0.4065566, -0.17193478, 0.026758432)
+mesh = SubResource("ArrayMesh_1auqc")
+
+[node name="cobweb_006" type="Node3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode" unique_id=1075549963]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 28.140303, -0.5526993, -141.29689)
+
+[node name="cobweb_006_cobwebs_0" type="MeshInstance3D" parent="untitled2/Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode/cobweb_006" unique_id=1904654483]
+transform = Transform3D(-0.5713623, 5.489236e-09, -0.12557901, -5.489229e-09, 0.585, 5.0546202e-08, 0.12557901, 5.0546202e-08, -0.5713623, -3.1892161, -1.8721925, 1.955212)
+mesh = SubResource("ArrayMesh_78a53")
+
+[node name="Sprite3D" type="Sprite3D" parent="untitled2" unique_id=107515111]
+transform = Transform3D(0.6846183, 0, 0, 0, 0.97087383, 0, 0, 0, 0.97087383, 0.5109751, 1.2653589, 0.16487467)
+modulate = Color(0.13682577, 0.13682574, 0.13682571, 1)
+texture = ExtResource("15_p04tk")
+
+[node name="Sprite3D2" type="Sprite3D" parent="untitled2" unique_id=892161114]
+transform = Transform3D(0.32163617, 0, 0, 0, 0.44422892, 0, 0, 0, 0.97087383, 0.94256854, 0.9427185, 0.18670547)
+modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
+texture = ExtResource("15_p04tk")
+
+[node name="Sprite3D3" type="Sprite3D" parent="untitled2" unique_id=1660706454]
+transform = Transform3D(0.36132583, 0, 0, 0, 0.5500747, 0, 0, 0, 0.97087383, 0.99524283, 1.4134971, 0.18267417)
+modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
+texture = ExtResource("15_p04tk")
+
+[node name="Sprite3D4" type="Sprite3D" parent="untitled2" unique_id=1318643089]
+transform = Transform3D(0.15662235, 0, 0, 0, 0.20600623, 0, 0, 0, 0.97087383, 1.402512, 1.2566875, 0.18267417)
+modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
+texture = ExtResource("15_p04tk")
+
+[node name="Sprite3D6" type="Sprite3D" parent="untitled2" unique_id=1731734189]
+transform = Transform3D(0.15662235, 0, 0, 0, 0.20600623, 0, 0, 0, 0.97087383, 1.1389848, 1.8120546, 0.20412529)
+modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
+texture = ExtResource("15_p04tk")
+
+[node name="Sprite3D5" type="Sprite3D" parent="untitled2" unique_id=640933497]
+transform = Transform3D(0.15662235, 0, 0, 0, 0.20600623, 0, 0, 0, 0.97087383, 1.400334, 1.5811963, 0.18267417)
+modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
+texture = ExtResource("15_p04tk")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=34083238]
+libraries/ = SubResource("AnimationLibrary_rv8n3")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1846516251]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.0016663074, 1.9082782, -1.5986774)
@@ -913,70 +982,6 @@ script = ExtResource("12_rv8n3")
 
 [node name="Timer" type="Timer" parent="SpotLight3D" unique_id=1791114304]
 autostart = true
-
-[node name="CrumpledPaper" parent="." unique_id=945208181 instance=ExtResource("12_4xyih")]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.39234322, 0.81271136, -1.5799118)
-
-[node name="Cobwebs" type="Node3D" parent="." unique_id=2080791657]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5562553, 0, -2.3703878)
-
-[node name="Sketchfab_model" type="Node3D" parent="Cobwebs" unique_id=1598955280]
-transform = Transform3D(1, 0, 0, 0, 2.220446e-16, 1, 0, -1, 2.220446e-16, 0, 0, 0)
-
-[node name="a4705601e6e04399a2a92c7cbda14e95_fbx" type="Node3D" parent="Cobwebs/Sketchfab_model" unique_id=1154345672]
-transform = Transform3D(0.01, 0, 0, 0, 0, -0.01, 0, 0.01, 0, 0, 0, 0)
-
-[node name="RootNode" type="Node3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx" unique_id=303544775]
-
-[node name="cobweb_001" type="Node3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode" unique_id=813621211]
-transform = Transform3D(-49.99904, 6.775544e-09, -0.30929193, 0.30929193, 2.1889073e-06, -49.99904, 6.7757364e-09, -50.000008, -2.188908e-06, -294.62683, 68.880394, 24.214096)
-
-[node name="cobweb_001_cobwebs_0" type="MeshInstance3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode/cobweb_001" unique_id=1396774961]
-mesh = SubResource("ArrayMesh_k5myu")
-
-[node name="cobweb_004" type="Node3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode" unique_id=1591342431]
-transform = Transform3D(-15.901366, -77.280136, 34.306683, -8.847394, -33.195686, -78.878334, 84.088585, -18.10656, -1.8117175, -330.6741, 215.15413, 57.203217)
-
-[node name="cobweb_004_cobwebs_0" type="MeshInstance3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode/cobweb_004" unique_id=672283158]
-transform = Transform3D(1.0000007, 3.7252903e-09, 0, 0, 1.0000002, -1.8626451e-09, 4.4703484e-08, -3.213063e-08, 1, 0.4065566, -0.17193478, 0.026758432)
-mesh = SubResource("ArrayMesh_1auqc")
-
-[node name="cobweb_006" type="Node3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode" unique_id=1075549963]
-transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 28.140303, -0.5526993, -141.29689)
-
-[node name="cobweb_006_cobwebs_0" type="MeshInstance3D" parent="Cobwebs/Sketchfab_model/a4705601e6e04399a2a92c7cbda14e95_fbx/RootNode/cobweb_006" unique_id=1904654483]
-transform = Transform3D(-0.5713623, 5.489236e-09, -0.12557901, -5.489229e-09, 0.585, 5.0546202e-08, 0.12557901, 5.0546202e-08, -0.5713623, -3.1892161, -1.8721925, 1.955212)
-mesh = SubResource("ArrayMesh_78a53")
-
-[node name="Sprite3D" type="Sprite3D" parent="." unique_id=107515111]
-transform = Transform3D(0.7051568, 0, 0, 0, 1, 0, 0, 0, 1, -0.2705412, 1.3033196, -2.0300293)
-modulate = Color(0.13682577, 0.13682574, 0.13682571, 1)
-texture = ExtResource("15_p04tk")
-
-[node name="Sprite3D2" type="Sprite3D" parent="." unique_id=892161114]
-transform = Transform3D(0.33128524, 0, 0, 0, 0.45755577, 0, 0, 0, 1, 0.174, 0.971, -2.0075436)
-modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
-texture = ExtResource("15_p04tk")
-
-[node name="Sprite3D3" type="Sprite3D" parent="." unique_id=1660706454]
-transform = Transform3D(0.3721656, 0, 0, 0, 0.5665769, 0, 0, 0, 1, 0.22825447, 1.455902, -2.0116959)
-modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
-texture = ExtResource("15_p04tk")
-
-[node name="Sprite3D4" type="Sprite3D" parent="." unique_id=1318643089]
-transform = Transform3D(0.16132101, 0, 0, 0, 0.21218641, 0, 0, 0, 1, 0.6477417, 1.294388, -2.0116959)
-modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
-texture = ExtResource("15_p04tk")
-
-[node name="Sprite3D6" type="Sprite3D" parent="." unique_id=1731734189]
-transform = Transform3D(0.16132101, 0, 0, 0, 0.21218641, 0, 0, 0, 1, 0.37630874, 1.8664162, -1.9896011)
-modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
-texture = ExtResource("15_p04tk")
-
-[node name="Sprite3D5" type="Sprite3D" parent="." unique_id=640933497]
-transform = Transform3D(0.16132101, 0, 0, 0, 0.21218641, 0, 0, 0, 1, 0.6454984, 1.6286321, -2.0116959)
-modulate = Color(0.45452422, 0.45452428, 0.45452422, 1)
-texture = ExtResource("15_p04tk")
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1992501990]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -2.2511818, 2.384193, -2.9271927)
@@ -1011,7 +1016,19 @@ transform = Transform3D(0.02569202, 0, -0.17815703, 0, 0.18000002, 0, 0.17815703
 dada = NodePath("..")
 lorr = 1
 
+[node name="camerasys" type="Node3D" parent="." unique_id=377586738]
+
+[node name="1A" type="Camera3D" parent="camerasys" unique_id=469881543]
+transform = Transform3D(0.9423006, 0, 0.33476785, 0, 1, 0, -0.33476785, 0, 0.9423006, 1.901062, 0.9465332, 0)
+
+[node name="1B" type="Camera3D" parent="camerasys" unique_id=457862399]
+transform = Transform3D(-0.939649, 0, -0.34214008, 0, 1, 0, 0.34214008, 0, -0.939649, 0, 0.4666748, -3.7506104)
+
+[node name="1C" type="Camera3D" parent="camerasys" unique_id=1534454701]
+transform = Transform3D(0.8926316, 0, -0.45078698, 0, 1, 0, 0.45078698, 0, 0.8926316, -1.6966553, 1, 0)
+
+[connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
 
 [editable path="plr"]
-[editable path="monitors"]
+[editable path="untitled2/monitors"]
