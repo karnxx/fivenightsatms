@@ -10,7 +10,13 @@ var curmoncam
 
 var dada
 
+var worldplr
+
+var worldmode = false
+ 
 var cammode = false
+
+var activava
 
 func _ready() -> void:
 	$Camera3D.make_current()
@@ -19,13 +25,24 @@ func _process(delta: float) -> void:
 	if get_parent().name == "world":
 		dada = get_parent()
 	camaccel()
-	if cammode == false:
+	worldplr = dada.get_node('worldplr')
+	activava = worldplr.activava
+	if activava:
+		cammode = false
+		$CanvasLayer/Panel.visible = false
+		$CanvasLayer/ColorRect.visible = false
+		$CanvasLayer/Panel2.visible = false
+	if cammode == false and activava == false:
 		$Camera3D.make_current()
-	if cammode == true:
+	if cammode == true and is_instance_valid(dada.plrmoncam):
 		dada.plrmoncam.make_current()
+	$CanvasLayer/ColorRect.visible = cammode
+	$CanvasLayer/Panel2.visible = cammode
 	cam_upds(delta)
 
 func camaccel():
+	if activava:
+		return
 	if get_viewport().get_mouse_position().x < get_viewport().get_visible_rect().size.x/2:
 		if get_viewport().get_mouse_position().x < get_viewport().get_visible_rect().size.x/3:
 			curaccel =  ((-get_viewport().get_mouse_position().x + (get_viewport().get_visible_rect().size.x/2))/(get_viewport().get_visible_rect().size.x/2)) * maxcaccel
@@ -39,6 +56,8 @@ func camaccel():
 	print(curaccel)
 
 func cam_upds(delta):
+	if activava:
+		return
 	cur += curaccel
 	if cur < deg_to_rad(max):
 		cur = deg_to_rad(max)
@@ -47,4 +66,18 @@ func cam_upds(delta):
 	$Camera3D.rotation.y = move_toward($Camera3D.rotation.y, cur, delta)
 
 func _on_panel_mouse_entered() -> void:
+	if activava:
+		return
 	cammode = !cammode
+
+func switchworldmode(val):
+	worldmode = val
+	if val == true:
+		worldplr.get_node('Camera3D').make_current()
+		worldplr.activava = true
+		worldplr.global_position = dada.get_node('worldplrspawn').global_position
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	elif val == false:
+		$Camera3D.make_current()
+		worldplr.activava = false
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE

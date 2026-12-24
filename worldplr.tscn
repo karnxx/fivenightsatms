@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://msikj6lxce2"]
+
+[ext_resource type="Script" uid="uid://xheg4v5njmhc" path="res://worldplr.gd" id="1_4ol0p"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ifeun"]
+radius = 0.25
+height = 1.5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ifeun"]
+radius = 0.25
+height = 1.5
+
+[node name="worldplr" type="CharacterBody3D" unique_id=1698169417]
+script = ExtResource("1_4ol0p")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1354072425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.23779297, 0)
+mesh = SubResource("CapsuleMesh_ifeun")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=572564598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.23902702, 0)
+shape = SubResource("CapsuleShape3D_ifeun")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1081259097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37646484, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Camera3D" unique_id=482943347]
