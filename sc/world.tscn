@@ -1101,6 +1101,13 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
 alignment = 0
 script = ExtResource("4_c6wlr")
 
+[node name="Button" type="Button" parent="plr/CanvasLayer" unique_id=113479662]
+offset_left = 101.0
+offset_top = 879.0
+offset_right = 311.0
+offset_bottom = 942.0
+text = "GET UP"
+
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=85250151]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.987, -1.127)
 light_color = Color(1, 0.6431373, 0.59607846, 1)
@@ -1141,7 +1148,7 @@ transform = Transform3D(0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0, 0.009688139,
 mesh = SubResource("ArrayMesh_67bvu")
 
 [node name="left_door" type="MeshInstance3D" parent="untitled2" unique_id=1690250460]
-transform = Transform3D(0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0)
+transform = Transform3D(0.00968814, 0, 0, 0, 0.00968814, 0, 0, 0, 0.00968814, 0, 0, 0)
 mesh = SubResource("ArrayMesh_ql5bb")
 
 [node name="right_wall" type="MeshInstance3D" parent="untitled2" unique_id=705426328]
@@ -1149,7 +1156,7 @@ transform = Transform3D(0.009688139, 0, 0, 0, 0.009688139, 0, 0, 0, 0.009688139,
 mesh = SubResource("ArrayMesh_v2qfi")
 
 [node name="right_door" type="MeshInstance3D" parent="untitled2" unique_id=465058302]
-transform = Transform3D(0.009688141, 0, 0, 0, 0.009688141, 0, 0, 0, 0.009688141, 0, 0, 0)
+transform = Transform3D(0.009688142, 0, 0, 0, 0.009688142, 0, 0, 0, 0.009688142, 0, 0, 0)
 mesh = SubResource("ArrayMesh_p3ewo")
 
 [node name="Body16" type="MeshInstance3D" parent="untitled2" unique_id=246415620]
@@ -1347,6 +1354,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.808044, 1.0795288, -3.0168
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.13287, 0.9916992, -3.0660138)
 
 [connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
+[connection signal="pressed" from="plr/CanvasLayer/Button" to="plr" method="_on_button_pressed"]
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
 
 [editable path="plr"]

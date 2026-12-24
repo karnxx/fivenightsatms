@@ -32,6 +32,7 @@ func _process(delta: float) -> void:
 		$CanvasLayer/Panel.visible = false
 		$CanvasLayer/ColorRect.visible = false
 		$CanvasLayer/Panel2.visible = false
+		$CanvasLayer/Button.visible = false
 	if cammode == false and activava == false:
 		$Camera3D.make_current()
 	if cammode == true and is_instance_valid(dada.plrmoncam):
@@ -77,7 +78,11 @@ func switchworldmode(val):
 		worldplr.activava = true
 		worldplr.global_position = dada.get_node('worldplrspawn').global_position
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+		cammode = false
 	elif val == false:
 		$Camera3D.make_current()
 		worldplr.activava = false
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+func _on_button_pressed() -> void:
+	switchworldmode(true)
