@@ -6,3 +6,5 @@ They came to crack JEE, but something else cracked them first.... (hehe)
 Mayukh, Ishan, Naitik, Shlok, Anish, Nishanth, Krishiv, were just a group of students going to the same tuition centre. Their goal was to crack JEE, but the endless assignments and tests piled up, they lost sleep and one day they had enough.
 
 You are here to find out what happened to them. Mayukh was your best-friend.. Is he still in there?
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/81d02f88-c9e3-4149-bc05-750bbf393d56" />
