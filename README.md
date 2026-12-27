@@ -2,8 +2,8 @@
 Basically a fnaf inspired game but instead of animatronics, there are my friends.
 
 ### description
-They came to crack JEE, but something else cracked them first.... (hehe)
-Mayukh, Ishan, Naitik, Shlok, Anish, Nishanth, Krishiv, were just a group of students going to the same tuition centre. Their goal was to crack JEE, but the endless assignments and tests piled up, they lost sleep and one day they had enough.
+They came to crack JEE, but something else cracked them first.... \
+Mayukh, Ishan, Naitik, Shlok, Anish, Nishanth, Krishiv, were just a group of students going to the same tuition centre. Their goal was to crack JEE, but the endless assignments and tests piled up, they lost sleep and one day they had enough. 
 
 You are here to find out what happened to them. Mayukh was your best-friend.. Is he still in there?
 
