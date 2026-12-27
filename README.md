@@ -1,5 +1,5 @@
 # fivenightsatmayukhs
-Basically a fnaf spinoff but instead of animatronics, there are my friends.
+Basically a fnaf inspired game but instead of animatronics, there are my friends.
 
 ### description
 They came to crack JEE, but something else cracked them first.... (hehe)
