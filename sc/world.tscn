@@ -44,8 +44,7 @@ ambient_light_energy = 0.7
 reflected_light_source = 1
 tonemap_exposure = 0.5
 ssao_enabled = true
-ssao_radius = 16.0
-ssao_intensity = 16.0
+ssao_intensity = 4.0
 ssao_power = 0.00075824896
 ssao_detail = 0.96
 ssao_horizon = 0.77
@@ -995,79 +994,6 @@ offset_top = -964.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="a" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1526884390 node_paths=PackedStringArray("cam")]
-layout_mode = 0
-offset_left = 224.0
-offset_top = 21.0
-offset_right = 329.21
-offset_bottom = 85.85501
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-cam = NodePath("../../../../camerasys/1A")
-
-[node name="b" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=453618425 node_paths=PackedStringArray("cam")]
-layout_mode = 0
-offset_left = 482.0
-offset_top = 131.0
-offset_right = 587.20996
-offset_bottom = 195.85501
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-cam = NodePath("../../../../camerasys/1B")
-
-[node name="c7" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=277571290]
-layout_mode = 0
-offset_left = 657.0
-offset_top = 156.0
-offset_right = 762.20996
-offset_bottom = 220.85501
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-
-[node name="asd" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1894559052]
-layout_mode = 0
-offset_left = 28.0
-offset_top = 201.0
-offset_right = 133.21002
-offset_bottom = 265.855
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-
-[node name="ad" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=820287787 node_paths=PackedStringArray("cam")]
-layout_mode = 0
-offset_left = 42.0
-offset_top = 856.0
-offset_right = 147.21002
-offset_bottom = 920.855
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-cam = NodePath("../../../../camerasys/2A")
-
-[node name="ga" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1199093891]
-layout_mode = 0
-offset_left = 183.0
-offset_top = 275.0
-offset_right = 288.21
-offset_bottom = 339.85498
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-
-[node name="ja" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1621989120]
-layout_mode = 0
-offset_left = 34.0
-offset_top = 575.0
-offset_right = 139.20999
-offset_bottom = 639.855
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-
 [node name="1A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1182971311 node_paths=PackedStringArray("cam")]
 layout_mode = 0
 offset_left = 177.0
@@ -1116,15 +1042,101 @@ alignment = 0
 script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/2A")
 
-[node name="6" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=378526435]
+[node name="2B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1161183016 node_paths=PackedStringArray("cam")]
 layout_mode = 0
-offset_left = 682.0
-offset_top = 542.0
-offset_right = 787.20996
-offset_bottom = 606.855
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
 theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 2B"
 alignment = 0
 script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/2B")
+
+[node name="3A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=2088007030 node_paths=PackedStringArray("cam")]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 3A"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/3A")
+
+[node name="3B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=312270059 node_paths=PackedStringArray("cam")]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 3B"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/3B")
+
+[node name="4A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1674076086 node_paths=PackedStringArray("cam")]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 4A"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/4A")
+
+[node name="4B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=397640955 node_paths=PackedStringArray("cam")]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 4B"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/4B")
+
+[node name="5" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1385087483 node_paths=PackedStringArray("cam")]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 5"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/5")
 
 [node name="Button" type="Button" parent="plr/CanvasLayer" unique_id=113479662]
 offset_left = 101.0
@@ -1222,6 +1234,139 @@ spot_angle_attenuation = 21.856613
 transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
 
 [node name="Cube_002" parent="camerasys/2A/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1180529844, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="3A" type="Camera3D" parent="camerasys" unique_id=409553718]
+transform = Transform3D(-0.6464046, 0.33101884, -0.6874501, -0.018421551, 0.8939558, 0.44777644, 0.7627724, 0.30210868, -0.5717593, 11.066667, 2.0150452, -6.549653)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/3A" unique_id=2074023466]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/3A" unique_id=1675962907 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/3A/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1675962907, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="3B" type="Camera3D" parent="camerasys" unique_id=1461378290]
+transform = Transform3D(0.602459, -0.347494, 0.7185339, -0.018421602, 0.8939557, 0.44777644, -0.7979373, -0.28300354, 0.53217036, 18.106098, 2.0150452, 8.463437)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/3B" unique_id=242857867]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/3B" unique_id=932558617 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/3B/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(932558617, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="2B" type="Camera3D" parent="camerasys" unique_id=1876005540]
+transform = Transform3D(0.602459, -0.3474941, 0.718534, -0.018421602, 0.89395577, 0.4477765, -0.7979373, -0.2830035, 0.5321703, 31.095978, 2.0150452, 11.72605)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/2B" unique_id=1194962109]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/2B" unique_id=1677315611 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/2B/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1677315611, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="4A" type="Camera3D" parent="camerasys" unique_id=1018650982]
+transform = Transform3D(-0.6966441, 0.30976915, -0.6470936, -0.018421594, 0.8939557, 0.4477764, 0.7171804, 0.32386127, -0.6170626, 32.430786, 2.0150452, 3.959889)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4A" unique_id=34946487]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/4A" unique_id=1072755085 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/4A/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1072755085, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="4B" type="Camera3D" parent="camerasys" unique_id=1405886037]
+transform = Transform3D(-0.83511215, -0.26001558, 0.484747, -0.018421635, 0.8939557, 0.4477764, -0.5497712, 0.36501366, -0.7513432, 44.353054, 2.0150452, 3.8992157)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4B" unique_id=1301375262]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/4B" unique_id=39565239 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/4B/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(39565239, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="5" type="Camera3D" parent="camerasys" unique_id=1746333169]
+transform = Transform3D(0.7757608, 0.2953141, -0.5576601, -0.01842166, 0.8939558, 0.44777635, 0.63075817, -0.33709428, 0.69893605, 19.607426, 2.0150452, 17.865793)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/5" unique_id=1894484550]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/5" unique_id=1246179110 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/5/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1246179110, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
+[node name="6" type="Camera3D" parent="camerasys" unique_id=496881045]
+transform = Transform3D(-0.78779334, -0.2887513, 0.5440629, -0.018421667, 0.8939558, 0.4477763, -0.6156641, 0.3427327, -0.7095719, 34.526333, 2.0150452, -6.349962)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/6" unique_id=182003844]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/6" unique_id=814569241 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/6/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(814569241, 500280541) index="1" unique_id=1506754675]
 transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
 
 [node name="untitled2" type="Node3D" parent="." unique_id=1188010248]
@@ -1410,6 +1555,7 @@ lorr = 1
 transform = Transform3D(8.34, 0, 0, 0, 8.34, 0, 0, 0, 8.34, 5.3013153, -0.1531353, 3.6383057)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="fnamfullmap" unique_id=952886742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.013452897, 0)
 
 [node name="Body31" type="MeshInstance3D" parent="fnamfullmap/StaticBody3D" unique_id=1327527864]
 transform = Transform3D(0.0012411945, 0, 0, 0, 0.0012411945, 0, 0, 0, 0.0012411945, 2.2867432, 0.023057938, -0.973266)
@@ -1464,4 +1610,11 @@ shape = SubResource("ConcavePolygonShape3D_k125o")
 [editable path="camerasys/1A/Sketchfab_Scene"]
 [editable path="camerasys/1B/Sketchfab_Scene"]
 [editable path="camerasys/2A/Sketchfab_Scene"]
+[editable path="camerasys/3A/Sketchfab_Scene"]
+[editable path="camerasys/3B/Sketchfab_Scene"]
+[editable path="camerasys/2B/Sketchfab_Scene"]
+[editable path="camerasys/4A/Sketchfab_Scene"]
+[editable path="camerasys/4B/Sketchfab_Scene"]
+[editable path="camerasys/5/Sketchfab_Scene"]
+[editable path="camerasys/6/Sketchfab_Scene"]
 [editable path="untitled2/monitors"]
