@@ -19,7 +19,7 @@ func _ready() -> void:
 	offset = cube.global_rotation.y - global_rotation.y
 	roteate()
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if get_parent().get_parent().plrmoncam == self:
 		activee = true
 		print('asd')

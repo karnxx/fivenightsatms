@@ -13,7 +13,7 @@ var plr
 func _ready() -> void:
 	plr = get_node('plr')
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	$SpotLight3D2.visible = leftlight
 	$SpotLight3D3.visible = rightlight
 

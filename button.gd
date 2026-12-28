@@ -5,13 +5,13 @@ extends Node3D
 
 var lightpressed = false
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if lorr == 0:
 		dada.leftlight = lightpressed
 	elif lorr == 1:
 		dada.rightlight = lightpressed
 
-func _on_area_3d_input_event(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
+func _on_area_3d_input_event(_camera: Node, event: InputEvent, _event_position: Vector3, _normal: Vector3, _shape_idx: int) -> void:
 	if event is InputEventMouseButton and dada.plr.cammode == false:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.is_pressed():
 			if lorr == 0:
@@ -20,7 +20,7 @@ func _on_area_3d_input_event(camera: Node, event: InputEvent, event_position: Ve
 				dada.doortoggle('r')
 			print('ss')
 
-func _on_area_3d_input_event2(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
+func _on_area_3d_input_event2(_camera: Node, event: InputEvent, _event_position: Vector3, _normal: Vector3, _shape_idx: int) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and dada.plr.cammode == false:
 		if event.pressed:
 			lightpressed = true
