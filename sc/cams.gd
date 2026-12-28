@@ -1,14 +1,22 @@
 extends Camera3D
 
 var activee = false
-var currot = 0.0
+var currot 
+var camcurrot 
+
 var angle = 0.0
 
 @export var mangle : float
 @export var plangle : float
 
+@onready var cube = $Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode/Cube_002
+
+var offset = 0.0
+
 func _ready() -> void:
 	currot = rotation.y
+	camcurrot = $Sketchfab_Scene.global_rotation.y
+	offset = cube.global_rotation.y - global_rotation.y
 	roteate()
 
 func _process(delta: float) -> void:
@@ -18,6 +26,9 @@ func _process(delta: float) -> void:
 	else:
 		activee = false
 	get_node("SpotLight3D").visible = activee
+	$Sketchfab_Scene.visible = !activee
+	$Sketchfab_Scene.global_rotation.y = camcurrot
+	cube.global_rotation.y = global_rotation.y + offset
 
 func updrot(vaal):
 	rotation.y = currot + deg_to_rad(vaal)

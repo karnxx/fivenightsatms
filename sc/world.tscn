@@ -10,6 +10,7 @@
 [ext_resource type="FontFile" uid="uid://box3ibkwu004s" path="res://Tiny5-Bold.ttf" id="5_yc3uy"]
 [ext_resource type="Texture2D" uid="uid://ccalwwpka1p4y" path="res://office/untitled_Body8.png" id="6_4xyih"]
 [ext_resource type="Texture2D" uid="uid://bffqvte23j2gm" path="res://office/untitled_Body4.png" id="7_rv8n3"]
+[ext_resource type="PackedScene" uid="uid://16yqkhicy3lc" path="res://sc/scene.gltf" id="8_05lvh"]
 [ext_resource type="Texture2D" uid="uid://1qq6f2bknyga" path="res://office/untitled_Body12.png" id="8_232hu"]
 [ext_resource type="Texture2D" uid="uid://qhsck60ntivb" path="res://office/untitled_Body15.png" id="9_p04tk"]
 [ext_resource type="Texture2D" uid="uid://ba63rvy45kitc" path="res://office/untitled_Body14.png" id="10_pnps5"]
@@ -1178,6 +1179,12 @@ spot_attenuation = 1.97
 spot_angle = 50.54
 spot_angle_attenuation = 2.3784142
 
+[node name="Sketchfab_Scene" parent="camerasys/1A" unique_id=1995399367 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.046013974, -0.0036795707, 0.038329836, 0.014911966, 0.056767836, -0.012451857, -0.035501383, 0.019075546, 0.044449702, -0.005455017, 0.08413744, 0.028272629)
+
+[node name="Cube_002" parent="camerasys/1A/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1995399367, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(12.360074, 8.171562, 3.7239954, 0, -6.3356395, 13.902292, 8.98012, -11.24719, -5.12564, 45.323196, 197.38712, 92.458595)
+
 [node name="1B" type="Camera3D" parent="camerasys" unique_id=457862399]
 transform = Transform3D(-0.8741603, 0.25882652, -0.41091648, -0.068670064, 0.7717584, 0.63219714, 0.48075768, 0.58085954, -0.656867, 22.451355, 2.225708, -5.0195313)
 fov = 69.754814
@@ -1192,6 +1199,12 @@ spot_range = 4.797
 spot_attenuation = 0.75
 spot_angle = 65.5
 
+[node name="Sketchfab_Scene" parent="camerasys/1B" unique_id=144340392 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.054619405, -0.004120208, -0.024489693, -0.012647312, 0.046305515, -0.035997868, 0.021372108, 0.037931856, 0.041284498, 0.024290085, -0.27297592, -0.22360992)
+
+[node name="Cube_002" parent="camerasys/1B/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(144340392, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(13.549731, -6.4227304, -2.9270062, 5.896972e-08, -6.3356376, 13.90229, -7.058245, -12.32973, -5.6189814, 45.32422, 197.3872, 92.456055)
+
 [node name="2A" type="Camera3D" parent="camerasys" unique_id=1534454701]
 transform = Transform3D(-0.6464046, 0.3310188, -0.68745005, -0.018421551, 0.89395577, 0.4477764, 0.7627724, 0.30210865, -0.5717592, 19.007568, 2.0150452, -0.2972412)
 script = ExtResource("23_3c2dk")
@@ -1204,6 +1217,12 @@ spot_range = 140.777
 spot_attenuation = -1.41
 spot_angle = 44.8
 spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/2A" unique_id=1180529844 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/2A/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1180529844, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
 
 [node name="untitled2" type="Node3D" parent="." unique_id=1188010248]
 transform = Transform3D(1.03, 0, 0, 0, 1.03, 0, 0, 0, 1.03, -0.79684556, 0, -2.19985)
@@ -1442,4 +1461,7 @@ shape = SubResource("ConcavePolygonShape3D_k125o")
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
 
 [editable path="plr"]
+[editable path="camerasys/1A/Sketchfab_Scene"]
+[editable path="camerasys/1B/Sketchfab_Scene"]
+[editable path="camerasys/2A/Sketchfab_Scene"]
 [editable path="untitled2/monitors"]
