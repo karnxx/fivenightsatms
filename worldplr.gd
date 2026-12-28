@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
 
-const SPEED = 2
+var SPEED = 2
 var activava = false
 var sens = 0.001
 
@@ -10,6 +10,10 @@ func _input(event: InputEvent) -> void:
 		rotate_y(-event.relative.x * sens)
 		$Camera3D.rotate_x(-event.relative.y * sens)
 		$Camera3D.rotation.x = clamp($Camera3D.rotation.x,deg_to_rad(-89.0),deg_to_rad(89.0))
+	if Input.is_action_pressed("run"):
+		SPEED = 4
+	else:
+		SPEED = 2
 
 func _physics_process(delta: float) -> void:
 	movement(delta) 
