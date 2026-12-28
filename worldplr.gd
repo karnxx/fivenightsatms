@@ -5,6 +5,8 @@ var SPEED = 2
 var activava = false
 var sens = 0.001
 
+var lighta = false
+
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion and activava:
 		rotate_y(-event.relative.x * sens)
@@ -14,6 +16,11 @@ func _input(event: InputEvent) -> void:
 		SPEED = 4
 	else:
 		SPEED = 2
+	if Input.is_action_pressed("flash"):
+		lighta = true
+	else:
+		lighta = false
+	$Camera3D/SpotLight3D.visible = lighta
 
 func _physics_process(delta: float) -> void:
 	movement(delta) 
