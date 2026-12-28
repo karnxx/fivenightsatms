@@ -9,8 +9,11 @@
 [ext_resource type="Texture2D" uid="uid://kipb41fxjetn" path="res://office/untitled_Body7.png" id="5_q0sqe"]
 [ext_resource type="FontFile" uid="uid://box3ibkwu004s" path="res://Tiny5-Bold.ttf" id="5_yc3uy"]
 [ext_resource type="Texture2D" uid="uid://ccalwwpka1p4y" path="res://office/untitled_Body8.png" id="6_4xyih"]
+[ext_resource type="Texture2D" uid="uid://d08qdlbxm6fbm" path="res://map_outline.png" id="6_fescs"]
+[ext_resource type="Texture2D" uid="uid://5bwh0wniktj" path="res://youarehere.png" id="7_cmnfd"]
 [ext_resource type="Texture2D" uid="uid://bffqvte23j2gm" path="res://office/untitled_Body4.png" id="7_rv8n3"]
 [ext_resource type="PackedScene" uid="uid://16yqkhicy3lc" path="res://sc/scene.gltf" id="8_05lvh"]
+[ext_resource type="Script" uid="uid://b7hq6d7oy5lyq" path="res://sc/label.gd" id="8_74hf2"]
 [ext_resource type="Texture2D" uid="uid://1qq6f2bknyga" path="res://office/untitled_Body12.png" id="8_232hu"]
 [ext_resource type="Texture2D" uid="uid://qhsck60ntivb" path="res://office/untitled_Body15.png" id="9_p04tk"]
 [ext_resource type="Texture2D" uid="uid://ba63rvy45kitc" path="res://office/untitled_Body14.png" id="10_pnps5"]
@@ -989,17 +992,22 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -795.0
-offset_top = -964.0
+offset_left = -569.0
+offset_top = -765.0
+offset_right = 34.214966
+offset_bottom = 48.841187
 grow_horizontal = 0
 grow_vertical = 0
+scale = Vector2(0.935, 0.935)
 
 [node name="1A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1182971311 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 177.0
-offset_top = 678.0
-offset_right = 270.0
-offset_bottom = 751.0
+offset_left = 467.37967
+offset_top = 364.7059
+offset_right = 560.37964
+offset_bottom = 437.7059
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1011,11 +1019,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/1A")
 
 [node name="1B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1654776751 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 490.0
-offset_top = 678.0
-offset_right = 584.0
-offset_bottom = 751.0
+offset_left = 467.37967
+offset_top = 250.2674
+offset_right = 561.3797
+offset_bottom = 323.2674
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1027,11 +1037,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/1B")
 
 [node name="2A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=255950642 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 364.70587
+offset_top = 206.41711
+offset_right = 460.70587
+offset_bottom = 279.4171
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1043,11 +1055,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/2A")
 
 [node name="2B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1161183016 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 175.40108
+offset_top = 411.76474
+offset_right = 271.40106
+offset_bottom = 484.76474
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1059,11 +1073,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/2B")
 
 [node name="3A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=2088007030 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 499.46527
+offset_top = 34.224594
+offset_right = 595.4653
+offset_bottom = 107.224594
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1075,11 +1091,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/3A")
 
 [node name="3B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=312270059 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 244.9198
+offset_top = 142.24597
+offset_right = 340.9198
+offset_bottom = 215.24597
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1091,11 +1109,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/3B")
 
 [node name="4A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1674076086 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 297.32623
+offset_top = 478.0749
+offset_right = 393.32623
+offset_bottom = 551.0749
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1107,11 +1127,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/4A")
 
 [node name="4B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=397640955 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 303.74335
+offset_top = 731.55084
+offset_right = 399.74335
+offset_bottom = 804.55084
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1123,11 +1145,13 @@ script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/4B")
 
 [node name="5" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1385087483 node_paths=PackedStringArray("cam")]
+z_index = 4
 layout_mode = 0
-offset_left = 575.0
-offset_top = 561.0
-offset_right = 671.0
-offset_bottom = 634.0
+offset_left = 32.0856
+offset_top = 200.0
+offset_right = 128.0856
+offset_bottom = 273.0
+scale = Vector2(0.72, 0.72)
 theme_override_constants/line_spacing = -11
 theme_override_fonts/font = ExtResource("5_yc3uy")
 theme_override_font_sizes/font_size = 28
@@ -1137,6 +1161,56 @@ text = " CAM
 alignment = 0
 script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/5")
+
+[node name="6" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1146811832 node_paths=PackedStringArray("cam")]
+z_index = 4
+layout_mode = 0
+offset_left = 504.81287
+offset_top = 496.25665
+offset_right = 600.81287
+offset_bottom = 569.25665
+scale = Vector2(0.72, 0.72)
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 6"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/6")
+
+[node name="TextureRect" type="TextureRect" parent="plr/CanvasLayer/Panel2" unique_id=1199568318]
+layout_mode = 0
+offset_left = 585.0467
+offset_top = 8.411209
+offset_right = 2057.0466
+offset_bottom = 1076.4113
+rotation = 1.5707964
+scale = Vector2(0.535, 0.535)
+mouse_filter = 2
+texture = ExtResource("6_fescs")
+
+[node name="Youarehere" type="TextureRect" parent="plr/CanvasLayer/Panel2" unique_id=649471790]
+layout_mode = 0
+offset_left = 505.8823
+offset_top = 327.27274
+offset_right = 513.8823
+offset_bottom = 335.27274
+scale = Vector2(2.355, 2.355)
+mouse_filter = 2
+texture = ExtResource("7_cmnfd")
+script = ExtResource("8_74hf2")
+
+[node name="Label" type="Label" parent="plr/CanvasLayer/Panel2" unique_id=1256125831]
+layout_mode = 0
+offset_left = 455.61496
+offset_top = 324.06418
+offset_right = 497.61496
+offset_bottom = 349.06418
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 21
+text = "YOU"
 
 [node name="Button" type="Button" parent="plr/CanvasLayer" unique_id=113479662]
 offset_left = 101.0
