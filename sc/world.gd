@@ -12,7 +12,6 @@ var plr
 
 func _ready() -> void:
 	plr = get_node('plr')
-	
 
 func _process(delta: float) -> void:
 	$SpotLight3D2.visible = leftlight

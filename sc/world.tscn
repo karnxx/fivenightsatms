@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://hn12xbpqlgkn" path="res://office/untitled_Body6.png" id="4_5xmmo"]
 [ext_resource type="Script" uid="uid://cinb04vmqolmt" path="res://sc/button.gd" id="4_c6wlr"]
 [ext_resource type="Texture2D" uid="uid://kipb41fxjetn" path="res://office/untitled_Body7.png" id="5_q0sqe"]
+[ext_resource type="FontFile" uid="uid://box3ibkwu004s" path="res://Tiny5-Bold.ttf" id="5_yc3uy"]
 [ext_resource type="Texture2D" uid="uid://ccalwwpka1p4y" path="res://office/untitled_Body8.png" id="6_4xyih"]
 [ext_resource type="Texture2D" uid="uid://bffqvte23j2gm" path="res://office/untitled_Body4.png" id="7_rv8n3"]
 [ext_resource type="Texture2D" uid="uid://1qq6f2bknyga" path="res://office/untitled_Body12.png" id="8_232hu"]
@@ -22,6 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://t5ej1ngtf8fm" path="res://corridoor/CORRIDOOR_Body19.png" id="14_c6wlr"]
 [ext_resource type="Texture2D" uid="uid://bi7f1ucqdyid2" path="res://icon.svg" id="15_p04tk"]
 [ext_resource type="PackedScene" uid="uid://bg7522laaan3k" path="res://button.tscn" id="20_aexmv"]
+[ext_resource type="Script" uid="uid://liy0gnfy1w1k" path="res://sc/cams.gd" id="23_3c2dk"]
 [ext_resource type="Texture2D" uid="uid://dtephxmtilyju" path="res://fullmap/fnamfullmap_Body32.png" id="23_bc1ir"]
 [ext_resource type="PackedScene" uid="uid://msikj6lxce2" path="res://worldplr.tscn" id="24_3c2dk"]
 
@@ -988,7 +990,7 @@ offset_top = -964.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="1a" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1526884390 node_paths=PackedStringArray("cam")]
+[node name="a" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1526884390 node_paths=PackedStringArray("cam")]
 layout_mode = 0
 offset_left = 224.0
 offset_top = 21.0
@@ -999,7 +1001,7 @@ alignment = 0
 script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/1A")
 
-[node name="1b" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=453618425 node_paths=PackedStringArray("cam")]
+[node name="b" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=453618425 node_paths=PackedStringArray("cam")]
 layout_mode = 0
 offset_left = 482.0
 offset_top = 131.0
@@ -1010,18 +1012,7 @@ alignment = 0
 script = ExtResource("4_c6wlr")
 cam = NodePath("../../../../camerasys/1B")
 
-[node name="8" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=820287787 node_paths=PackedStringArray("cam")]
-layout_mode = 0
-offset_left = 42.0
-offset_top = 856.0
-offset_right = 147.21002
-offset_bottom = 920.855
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-cam = NodePath("../../../../camerasys/1C")
-
-[node name="7" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=277571290]
+[node name="c7" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=277571290]
 layout_mode = 0
 offset_left = 657.0
 offset_top = 156.0
@@ -1031,7 +1022,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
 alignment = 0
 script = ExtResource("4_c6wlr")
 
-[node name="5" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1894559052]
+[node name="asd" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1894559052]
 layout_mode = 0
 offset_left = 28.0
 offset_top = 201.0
@@ -1041,17 +1032,28 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
 alignment = 0
 script = ExtResource("4_c6wlr")
 
-[node name="2a" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1199093891]
+[node name="ad" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=820287787 node_paths=PackedStringArray("cam")]
 layout_mode = 0
-offset_left = 175.0
-offset_top = 577.0
-offset_right = 280.21
-offset_bottom = 641.855
+offset_left = 42.0
+offset_top = 856.0
+offset_right = 147.21002
+offset_bottom = 920.855
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/2A")
+
+[node name="ga" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1199093891]
+layout_mode = 0
+offset_left = 183.0
+offset_top = 275.0
+offset_right = 288.21
+offset_bottom = 339.85498
 theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
 alignment = 0
 script = ExtResource("4_c6wlr")
 
-[node name="3" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1621989120]
+[node name="ja" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1621989120]
 layout_mode = 0
 offset_left = 34.0
 offset_top = 575.0
@@ -1061,25 +1063,53 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
 alignment = 0
 script = ExtResource("4_c6wlr")
 
-[node name="2b" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1182971311]
+[node name="1A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1182971311 node_paths=PackedStringArray("cam")]
 layout_mode = 0
 offset_left = 177.0
-offset_top = 680.0
-offset_right = 282.21
-offset_bottom = 744.855
+offset_top = 678.0
+offset_right = 270.0
+offset_bottom = 751.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
 theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " 	CAM
+ 1A"
 alignment = 0
 script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/1A")
 
-[node name="4a" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=255950642]
+[node name="1B" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1654776751 node_paths=PackedStringArray("cam")]
 layout_mode = 0
-offset_left = 489.0
-offset_top = 580.0
-offset_right = 594.20996
-offset_bottom = 644.855
+offset_left = 490.0
+offset_top = 678.0
+offset_right = 584.0
+offset_bottom = 751.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
 theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 1B	"
 alignment = 0
 script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/1B")
+
+[node name="2A" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=255950642 node_paths=PackedStringArray("cam")]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 561.0
+offset_right = 671.0
+offset_bottom = 634.0
+theme_override_constants/line_spacing = -11
+theme_override_fonts/font = ExtResource("5_yc3uy")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
+text = " CAM
+ 2A"
+alignment = 0
+script = ExtResource("4_c6wlr")
+cam = NodePath("../../../../camerasys/2A")
 
 [node name="6" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=378526435]
 layout_mode = 0
@@ -1087,16 +1117,6 @@ offset_left = 682.0
 offset_top = 542.0
 offset_right = 787.20996
 offset_bottom = 606.855
-theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
-alignment = 0
-script = ExtResource("4_c6wlr")
-
-[node name="4b" type="Button" parent="plr/CanvasLayer/Panel2" unique_id=1654776751]
-layout_mode = 0
-offset_left = 490.0
-offset_top = 673.0
-offset_right = 595.20996
-offset_bottom = 737.855
 theme_override_styles/normal = SubResource("StyleBoxFlat_pxuhu")
 alignment = 0
 script = ExtResource("4_c6wlr")
@@ -1119,6 +1139,50 @@ shadow_bias = 2.216
 shadow_normal_bias = 3.102
 omni_range = 2.0
 omni_attenuation = 2.155
+
+[node name="camerasys" type="Node3D" parent="." unique_id=377586738]
+
+[node name="1A" type="Camera3D" parent="camerasys" unique_id=469881543]
+transform = Transform3D(-0.81625706, -0.23085384, 0.5295574, -0.06132616, 0.9461304, 0.31792563, -0.5744247, 0.2270333, -0.78644276, 28.18489, 1.804657, -4.871591)
+script = ExtResource("23_3c2dk")
+mangle = -40.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/1A" unique_id=1893218588]
+light_energy = 17.12
+light_indirect_energy = 8.949
+light_volumetric_fog_energy = 2.732
+spot_range = 14.177
+spot_attenuation = 1.97
+spot_angle = 50.54
+spot_angle_attenuation = 2.3784142
+
+[node name="1B" type="Camera3D" parent="camerasys" unique_id=457862399]
+transform = Transform3D(-0.8741603, 0.25882652, -0.41091648, -0.068670064, 0.7717584, 0.63219714, 0.48075768, 0.58085954, -0.656867, 22.451355, 2.225708, -5.0195313)
+fov = 69.754814
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 47.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/1B" unique_id=1585006484]
+light_energy = 2.446
+light_indirect_energy = 15.85
+spot_range = 4.797
+spot_attenuation = 0.75
+spot_angle = 65.5
+
+[node name="2A" type="Camera3D" parent="camerasys" unique_id=1534454701]
+transform = Transform3D(-0.6464046, 0.3310188, -0.68745005, -0.018421551, 0.89395577, 0.4477764, 0.7627724, 0.30210865, -0.5717592, 19.007568, 2.0150452, -0.2972412)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/2A" unique_id=873461327]
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
 
 [node name="untitled2" type="Node3D" parent="." unique_id=1188010248]
 transform = Transform3D(1.03, 0, 0, 0, 1.03, 0, 0, 0, 1.03, -0.79684556, 0, -2.19985)
@@ -1302,18 +1366,6 @@ transform = Transform3D(0.02569202, 0, -0.17815703, 0, 0.18000002, 0, 0.17815703
 dada = NodePath("..")
 lorr = 1
 
-[node name="camerasys" type="Node3D" parent="." unique_id=377586738]
-
-[node name="1A" type="Camera3D" parent="camerasys" unique_id=469881543]
-transform = Transform3D(0.91375464, -0.074945964, 0.39929372, -0.06132618, 0.9461302, 0.31792563, -0.40161115, -0.3149932, 0.8599347, 1.9976807, 1.7349548, 0)
-
-[node name="1B" type="Camera3D" parent="camerasys" unique_id=457862399]
-transform = Transform3D(-0.87206733, 0.27484107, -0.40492103, -0.12424813, 0.6759534, 0.7263948, 0.47335088, 0.68377584, -0.55532837, 22.451355, 2.225708, -5.0195313)
-fov = 69.754814
-
-[node name="1C" type="Camera3D" parent="camerasys" unique_id=1534454701]
-transform = Transform3D(0.84252393, 0.022615924, -0.53818405, 0.09887268, 0.9756501, 0.19578399, 0.5295072, -0.21816435, 0.81977236, -2.0764923, 1.6912842, 0)
-
 [node name="fnamfullmap" type="Node3D" parent="." unique_id=2141452712]
 transform = Transform3D(8.34, 0, 0, 0, 8.34, 0, 0, 0, 8.34, 5.3013153, -0.1531353, 3.6383057)
 
@@ -1344,11 +1396,11 @@ transform = Transform3D(0.0012411945, 0, 0, 0, 0.0012411945, 0, 0, 0, 0.00124119
 mesh = SubResource("ArrayMesh_g6q30")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="fnamfullmap/StaticBody3D3" unique_id=1364775827]
-transform = Transform3D(0.0012411945, 0, 0, 0, 0.0012411945, 0, 0, 0, 0.0012411945, 2.2867432, 0.023057938, -0.973266)
+transform = Transform3D(0.0012411945, 0, 0, 0, 0.0012411945, 0, 0, 0, 0.0012411945, 2.2842698, 0.025180263, -0.9724463)
 shape = SubResource("ConcavePolygonShape3D_yc3uy")
 
 [node name="worldplr" parent="." unique_id=1698169417 instance=ExtResource("24_3c2dk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.808044, 1.0795288, -3.0168915)
+transform = Transform3D(-0.99999994, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.99999994, 24.808044, 1.0795288, -3.0168915)
 
 [node name="worldplrspawn" type="Marker3D" parent="." unique_id=513897505]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.13287, 0.9916992, -3.0660138)
