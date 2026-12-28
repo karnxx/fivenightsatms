@@ -10,6 +10,7 @@ func _input(event: InputEvent) -> void:
 		rotate_y(-event.relative.x * sens)
 		$Camera3D.rotate_x(-event.relative.y * sens)
 		$Camera3D.rotation.x = clamp($Camera3D.rotation.x,deg_to_rad(-89.0),deg_to_rad(89.0))
+
 func _physics_process(delta: float) -> void:
 	movement(delta) 
 	move_and_slide()

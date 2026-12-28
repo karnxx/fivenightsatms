@@ -25,3 +25,6 @@ shape = SubResource("CapsuleShape3D_ifeun")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37646484, 0)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Camera3D" unique_id=482943347]
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=280526652]
+target_position = Vector3(0, 0, -3)

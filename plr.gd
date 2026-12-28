@@ -18,6 +18,7 @@ var cammode = false
 
 var activava
 
+
 func _ready() -> void:
 	$Camera3D.make_current()
 
@@ -33,6 +34,19 @@ func _process(delta: float) -> void:
 		$CanvasLayer/ColorRect.visible = false
 		$CanvasLayer/Panel2.visible = false
 		$CanvasLayer/Button.visible = false
+		$CanvasLayer/cursor.visible = true
+		var ray = worldplr.get_node("Camera3D/RayCast3D")
+		print(ray.get_collider())
+		if ray.is_colliding():
+			if ray.get_collider().name == "chair":
+				if Input.is_action_just_pressed("ui_accept"):
+					switchworldmode(false)
+	else:
+		$CanvasLayer/cursor.visible = false
+		$CanvasLayer/Panel.visible = true
+		$CanvasLayer/ColorRect.visible = true
+		$CanvasLayer/Panel2.visible = true
+		$CanvasLayer/Button.visible = true
 	if cammode == false and activava == false:
 		$Camera3D.make_current()
 	if cammode == true and is_instance_valid(dada.plrmoncam):
