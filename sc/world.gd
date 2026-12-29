@@ -32,22 +32,30 @@ var powerlvldeplete = 1
 @onready var plrmoncam = $"camerasys/1A"
 
 var plr
+var worldplr
+
+var busy = false
 
 func _ready() -> void:
 	plr = get_node('plr')
+	worldplr = get_node('worldplr')
 
 func _process(delta: float) -> void:
 	$SpotLight3D2.visible = leftlight
 	$SpotLight3D3.visible = rightlight
 	
-	current_pwr -= powerlvldeplete * 0.8333 * delta
-	if current_pwr == 0:
+	if current_pwr > 0:
+		current_pwr -= powerlvldeplete * 1.25 * delta
+	if current_pwr <= 0:
 		if not leftdoor:
-			doortoggle("r")
-		if not rightdoor:	
+			doortoggle("l")
+		if not rightdoor:
 			doortoggle("r")
 		leftlight = false
 		rightlight = false
+	
+	
+	nish_proc()
 
 func doortoggle(which):
 	if current_pwr <= 0:
@@ -70,3 +78,37 @@ func doortoggle(which):
 			rightdoor = false
 			$AnimationPlayer.play("right_door_close")
 			powerlvldeplete += 1
+
+var plrcanbenishanthed = false
+var nishactive = false
+var nishpos
+
+func _on_nishanth_scare_body_entered(body: Node3D) -> void:
+	if body.name == "worldplr":
+		plrcanbenishanthed = true
+		get_tree().create_timer(randf_range(0.5,4)).timeout.connect(get_nishanthed)
+
+func _on_nishanth_scare_body_exited(body: Node3D) -> void:
+	if body.name == "worldplr":
+		plrcanbenishanthed = false
+
+func get_nishanthed():
+	nishactive = true
+	busy = true
+	nishpos = worldplr.global_position
+	get_tree().create_timer(4).timeout.connect(stopnish)
+
+func nish_proc():
+	if not nishactive:
+		return
+	if worldplr.global_position != nishpos:
+		nishkill()
+
+func nishkill():
+	nishactive = false
+	busy = false
+
+func stopnish():
+	nishactive = false
+	busy = false
+	

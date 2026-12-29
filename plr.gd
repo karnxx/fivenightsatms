@@ -44,11 +44,18 @@ func _process(delta: float) -> void:
 		$CanvasLayer/Button.visible = false
 		$CanvasLayer/cursor.visible = true
 		var ray = worldplr.get_node("Camera3D/RayCast3D")
-		print(ray.get_collider())
 		if ray.is_colliding():
 			if ray.get_collider().name == "chair":
 				if Input.is_action_just_pressed("ui_accept"):
 					switchworldmode(false)
+			if ray.get_collider().name == 'generator':
+				if Input.is_action_pressed("ui_accept"):
+					worldplr.can_move = false
+					dada.busy = true
+					dada.current_pwr = minf(dada.current_pwr + (delta * 10), 100)
+				elif Input.is_action_just_released("ui_accept") or dada.nishactive:
+					dada.busy = false
+					worldplr.can_move = true
 	else:
 		$CanvasLayer/cursor.visible = false
 		$CanvasLayer/Panel.visible = true

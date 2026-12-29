@@ -1019,6 +1019,9 @@ data = PackedVector3Array(204.90579, 0, 179.7049, 204.90579, 87.998695, 139.7043
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4vpnj"]
 data = PackedVector3Array(204.90579, 0, 179.7049, 204.90579, 87.998695, 139.7043, 204.90579, 0, 99.704895, 204.90579, 87.998695, 139.7043, 204.90579, 176, 99.704895, 204.90579, 0, 99.704895, 204.90579, 176, 179.7049, 204.90579, 87.998695, 139.7043, 204.90579, 0, 179.7049, 204.90579, 87.998695, 139.7043, 204.90579, 176, 179.7049, 204.90579, 176, 99.704895, 188.90579, 0, 179.7049, 196.9057, 0, 139.7043, 188.90579, 0, 99.704895, 196.9057, 0, 139.7043, 204.90579, 0, 99.704895, 188.90579, 0, 99.704895, 204.90579, 0, 179.7049, 196.9057, 0, 139.7043, 188.90579, 0, 179.7049, 196.9057, 0, 139.7043, 204.90579, 0, 179.7049, 204.90579, 0, 99.704895, 188.90579, 176, 179.7049, 188.90579, 87.998695, 139.7043, 188.90579, 176, 99.704895, 188.90579, 87.998695, 139.7043, 188.90579, 0, 99.704895, 188.90579, 176, 99.704895, 188.90579, 0, 179.7049, 188.90579, 87.998695, 139.7043, 188.90579, 176, 179.7049, 188.90579, 87.998695, 139.7043, 188.90579, 0, 179.7049, 188.90579, 0, 99.704895, 204.90579, 176, 179.7049, 196.9057, 176, 139.7043, 204.90579, 176, 99.704895, 196.9057, 176, 139.7043, 188.90579, 176, 99.704895, 204.90579, 176, 99.704895, 188.90579, 176, 179.7049, 196.9057, 176, 139.7043, 204.90579, 176, 179.7049, 196.9057, 176, 139.7043, 188.90579, 176, 179.7049, 188.90579, 176, 99.704895, 204.90579, 0, 179.7049, 196.9057, 87.998695, 179.7049, 204.90579, 176, 179.7049, 196.9057, 87.998695, 179.7049, 188.90579, 176, 179.7049, 204.90579, 176, 179.7049, 188.90579, 0, 179.7049, 196.9057, 87.998695, 179.7049, 204.90579, 0, 179.7049, 196.9057, 87.998695, 179.7049, 188.90579, 0, 179.7049, 188.90579, 176, 179.7049, 188.90579, 0, 99.704895, 196.9057, 87.998695, 99.704895, 188.90579, 176, 99.704895, 196.9057, 87.998695, 99.704895, 204.90579, 176, 99.704895, 188.90579, 176, 99.704895, 204.90579, 0, 99.704895, 196.9057, 87.998695, 99.704895, 188.90579, 0, 99.704895, 196.9057, 87.998695, 99.704895, 204.90579, 0, 99.704895, 204.90579, 176, 99.704895)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_ifeun"]
+size = Vector3(6.0009766, 2.7558594, 1.0991058)
+
 [node name="world" type="Node3D" unique_id=139572318]
 script = ExtResource("1_ioii6")
 
@@ -1733,6 +1736,18 @@ size = Vector3(0.9403076, 1, 0.97216797)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.184198, 0.67333984, -3.3658836)
 shape = SubResource("ConcavePolygonShape3D_k125o")
 
+[node name="generator" type="StaticBody3D" parent="." unique_id=2013927776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4113846, 0, -2.8569527)
+collision_mask = 0
+
+[node name="CSGBox3D" type="CSGBox3D" parent="generator" unique_id=207714156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.184198, 0.67333984, -3.3658836)
+size = Vector3(0.9403076, 1, 0.97216797)
+
+[node name="CSGBakedCollisionShape3D" type="CollisionShape3D" parent="generator" unique_id=86544872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.184198, 0.67333984, -3.3658836)
+shape = SubResource("ConcavePolygonShape3D_k125o")
+
 [node name="fnamfullmap2" type="Node3D" parent="." unique_id=256811791]
 transform = Transform3D(8.34, 0, 0, 0, 8.34, 0, 0, 0, 8.34, 5.301, -0.153, 3.638)
 
@@ -1793,9 +1808,17 @@ surface_material_override/0 = SubResource("StandardMaterial3D_02fkw")
 transform = Transform3D(0.008804074, 0, 0, 0, 0.010525204, 0, 0, 0, 0.010765188, -1.3121929, 0, -4.4103007)
 shape = SubResource("ConcavePolygonShape3D_4vpnj")
 
+[node name="nishanth_scare" type="Area3D" parent="." unique_id=1800641489]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="nishanth_scare" unique_id=269405677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.167923, 0.8779297, -6.1873846)
+shape = SubResource("BoxShape3D_ifeun")
+
 [connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
 [connection signal="pressed" from="plr/CanvasLayer/Button" to="plr" method="_on_button_pressed"]
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
+[connection signal="body_entered" from="nishanth_scare" to="." method="_on_nishanth_scare_body_entered"]
+[connection signal="body_exited" from="nishanth_scare" to="." method="_on_nishanth_scare_body_exited"]
 
 [editable path="plr"]
 [editable path="camerasys/1A/Sketchfab_Scene"]

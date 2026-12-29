@@ -7,6 +7,8 @@ var sens = 0.001
 
 var lighta = false
 
+var can_move = true
+
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion and activava:
 		rotate_y(-event.relative.x * sens)
@@ -23,7 +25,8 @@ func _input(event: InputEvent) -> void:
 	$Camera3D/SpotLight3D.visible = lighta
 
 func _physics_process(delta: float) -> void:
-	movement(delta) 
+	if can_move:
+		movement(delta) 
 	$Camera3D/SpotLight3D.visible = activava
 	move_and_slide()
 
