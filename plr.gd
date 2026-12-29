@@ -14,7 +14,15 @@ var worldplr
 
 var worldmode = false
  
-var cammode = false
+var cammode = false:
+	set(value):
+		if cammode == value:
+			return
+		cammode = value
+		if value == true:
+			dada.powerlvldeplete += 1
+		else:
+			dada.powerlvldeplete -= 1
 
 var activava
 
