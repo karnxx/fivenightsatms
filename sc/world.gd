@@ -1,7 +1,7 @@
 extends Node3D
 
-var leftdoor = false
-var rightdoor = false
+var leftdoor = true
+var rightdoor = true
 
 var leftlight = false
 var rightlight = false

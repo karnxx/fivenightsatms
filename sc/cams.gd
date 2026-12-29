@@ -22,9 +22,12 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if get_parent().get_parent().plrmoncam == self:
 		activee = true
-		print('asd')
 	else:
 		activee = false
+	if get_parent().get_parent().get_node('plr').cammode == false:
+		$SpotLight3D.visible = false
+	else:
+		$SpotLight3D.visible = true
 	get_node("SpotLight3D").visible = activee
 	$Sketchfab_Scene.visible = !activee
 	$Sketchfab_Scene.global_rotation.y = camcurrot
