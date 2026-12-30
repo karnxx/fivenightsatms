@@ -1841,209 +1841,244 @@ doors = [NodePath("ol2"), NodePath("or2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.797377, 0, 17.149136)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../pr2"), NodePath("../pr3"), NodePath("../pr4-h7"), NodePath("../pr5-h6")]
-stepstooffice = -1
+room = "pr"
+stepstooffice = 4
 
 [node name="pr2" type="Marker3D" parent="steps" unique_id=751357457 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.158855, 0, 17.639732)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../pr1"), NodePath("../pr3"), NodePath("../pr4-h7"), NodePath("../pr5-h6")]
-stepstooffice = -1
+room = "pr"
+stepstooffice = 4
 
 [node name="pr3" type="Marker3D" parent="steps" unique_id=771579211 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.004671, 0, 13.972904)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../pr1"), NodePath("../pr2"), NodePath("../pr4-h7"), NodePath("../pr5-h6")]
-stepstooffice = -1
+room = "pr"
+stepstooffice = 4
 
 [node name="pr4-h7" type="Marker3D" parent="steps" unique_id=1670387721 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.720427, 0, 13.788328)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../h7-e-pr4"), NodePath("../pr1"), NodePath("../pr2"), NodePath("../pr3"), NodePath("../pr5-h6")]
-stepstooffice = -1
+neighs = [NodePath("../ha7-e-pr4"), NodePath("../pr1"), NodePath("../pr2"), NodePath("../pr3"), NodePath("../pr5-h6")]
+room = "pr"
+stepstooffice = 3
 
 [node name="pr5-h6" type="Marker3D" parent="steps" unique_id=1650273459 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.534025, 0, 13.72772)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../h6-c1a1-pr5"), NodePath("../pr2"), NodePath("../pr1"), NodePath("../pr3"), NodePath("../pr4-h7")]
-stepstooffice = -1
+neighs = [NodePath("../ha6-c1a1-pr5"), NodePath("../pr2"), NodePath("../pr1"), NodePath("../pr3"), NodePath("../pr4-h7")]
+room = "pr"
+stepstooffice = 3
 
 [node name="c1a1-h" type="Marker3D" parent="steps" unique_id=104527545 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.93356, 0, 11.461409)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../c1a2"), NodePath("../c1a3-c1b1"), NodePath("../h6-c1a1-pr5")]
-stepstooffice = -1
+neighs = [NodePath("../c1a2"), NodePath("../c1a3-c1b1"), NodePath("../ha6-c1a1-pr5")]
+room = "c1a"
+stepstooffice = 3
 
 [node name="c1a2" type="Marker3D" parent="steps" unique_id=1632420932 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.991314, 0, 5.28028)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c1a1-h"), NodePath("../c1a3-c1b1")]
-stepstooffice = -1
+room = "c1a"
+stepstooffice = 4
 
 [node name="c1a3-c1b1" type="Marker3D" parent="steps" unique_id=1821389791 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.204372, 0, 11.488176)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c1a2"), NodePath("../c1a1-h"), NodePath("../c1b1-c1a3")]
-stepstooffice = -1
+room = "c1a"
+stepstooffice = 4
 
 [node name="c1b1-c1a3" type="Marker3D" parent="steps" unique_id=1764472293 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.892803, 0, 10.909989)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../c1b2"), NodePath(".")]
-stepstooffice = -1
+neighs = [NodePath("../c1b2"), NodePath("."), NodePath("../c1a3-c1b1")]
+room = "c1b"
+stepstooffice = 5
 
 [node name="c1b2" type="Marker3D" parent="steps" unique_id=460319389 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.067036, 0, 5.70736)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c1b1-c1a3")]
-stepstooffice = -1
+room = "c1b"
+stepstooffice = 6
 
-[node name="b1-h5" type="Marker3D" parent="steps" unique_id=2099633294 node_paths=PackedStringArray("neighs")]
+[node name="ba1-h5" type="Marker3D" parent="steps" unique_id=2099633294 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.881313, 0, 2.0791118)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../b2")]
-stepstooffice = -1
+neighs = [NodePath("../ba2"), NodePath("../ha5-b1")]
+room = "ba"
+stepstooffice = 3
 
-[node name="b2" type="Marker3D" parent="steps" unique_id=18730178 node_paths=PackedStringArray("neighs")]
+[node name="ba2" type="Marker3D" parent="steps" unique_id=18730178 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.4055, 0, 0.5812113)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../b1-h5")]
-stepstooffice = -1
+neighs = [NodePath("../ba1-h5")]
+room = "ba"
+stepstooffice = 4
 
-[node name="e-h7" type="Marker3D" parent="steps" unique_id=1746141688 node_paths=PackedStringArray("neighs")]
+[node name="ex-h7" type="Marker3D" parent="steps" unique_id=1746141688 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.874617, 0, 10.70036)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../h7-e-pr4")]
-stepstooffice = -1
+neighs = [NodePath("../ha7-e-pr4")]
+room = "ex"
+stepstooffice = 3
 
-[node name="h7-e-pr4" type="Marker3D" parent="steps" unique_id=1331528210 node_paths=PackedStringArray("neighs")]
+[node name="ha7-e-pr4" type="Marker3D" parent="steps" unique_id=1331528210 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.767757, 0, 10.900079)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../ol1-h"), NodePath("../or1-h"), NodePath("../h1"), NodePath("../h2-c2a1"), NodePath("../h3"), NodePath("../h4-p1"), NodePath("../h5-b1"), NodePath("../h6-c1a1-pr5"), NodePath("../e-h7"), NodePath("../pr4-h7")]
-stepstooffice = -1
+neighs = [NodePath("../ol1-h"), NodePath("../or1-h"), NodePath("../ha1"), NodePath("../ha2-c2a1"), NodePath("../ha3"), NodePath("../h4-p1"), NodePath("../ha5-b1"), NodePath("../ha6-c1a1-pr5"), NodePath("../ex-h7"), NodePath("../pr4-h7")]
+room = "ha"
+stepstooffice = 2
 
-[node name="h6-c1a1-pr5" type="Marker3D" parent="steps" unique_id=572561813 node_paths=PackedStringArray("neighs")]
+[node name="ha6-c1a1-pr5" type="Marker3D" parent="steps" unique_id=572561813 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.619213, 0, 11.099799)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../ol1-h"), NodePath("../or1-h"), NodePath("../h1"), NodePath("../h2-c2a1"), NodePath("../h3"), NodePath("../h4-p1"), NodePath("../h5-b1"), NodePath("../h7-e-pr4"), NodePath("../c1a1-h"), NodePath("../pr5-h6")]
-stepstooffice = -1
+neighs = [NodePath("../ol1-h"), NodePath("../or1-h"), NodePath("../ha1"), NodePath("../ha2-c2a1"), NodePath("../ha3"), NodePath("../h4-p1"), NodePath("../ha5-b1"), NodePath("../ha7-e-pr4"), NodePath("../c1a1-h"), NodePath("../pr5-h6")]
+room = "ha"
+stepstooffice = 2
 
-[node name="h5-b1" type="Marker3D" parent="steps" unique_id=1982074364 node_paths=PackedStringArray("neighs")]
+[node name="ha5-b1" type="Marker3D" parent="steps" unique_id=1982074364 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.036827, 0, 2.558268)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../or1-h"), NodePath("../ol1-h"), NodePath("../h1"), NodePath("../h2-c2a1"), NodePath("../h3"), NodePath("../h4-p1"), NodePath("../h6-c1a1-pr5"), NodePath("../h7-e-pr4"), NodePath("../b1-h5")]
-stepstooffice = -1
+neighs = [NodePath("../or1-h"), NodePath("../ol1-h"), NodePath("../ha1"), NodePath("../ha2-c2a1"), NodePath("../ha3"), NodePath("../h4-p1"), NodePath("../ha6-c1a1-pr5"), NodePath("../ha7-e-pr4"), NodePath("../ba1-h5")]
+room = "ha"
+stepstooffice = 2
 
-[node name="h3" type="Marker3D" parent="steps" unique_id=316645455 node_paths=PackedStringArray("neighs")]
+[node name="ha3" type="Marker3D" parent="steps" unique_id=316645455 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.416582, 0, 5.392535)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../or1-h"), NodePath("../or2"), NodePath("../h1"), NodePath("../h2-c2a1"), NodePath("../h6-c1a1-pr5"), NodePath("../h4-p1"), NodePath("../h5-b1"), NodePath("../h7-e-pr4")]
-stepstooffice = -1
+neighs = [NodePath("../or1-h"), NodePath("../or2"), NodePath("../ha1"), NodePath("../ha2-c2a1"), NodePath("../ha6-c1a1-pr5"), NodePath("../h4-p1"), NodePath("../ha5-b1"), NodePath("../ha7-e-pr4")]
+room = "ha"
+stepstooffice = 1
 
-[node name="h2-c2a1" type="Marker3D" parent="steps" unique_id=1462739831 node_paths=PackedStringArray("neighs")]
+[node name="ha2-c2a1" type="Marker3D" parent="steps" unique_id=1462739831 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.369257, 0, 1.0828962)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../h1"), NodePath("../h4-p1"), NodePath("../h3"), NodePath("../h5-b1"), NodePath("../h6-c1a1-pr5"), NodePath("../h7-e-pr4"), NodePath("../ol1-h"), NodePath("../or1-h"), NodePath("../c2a1-h2")]
-stepstooffice = -1
+neighs = [NodePath("../ha1"), NodePath("../h4-p1"), NodePath("../ha3"), NodePath("../ha5-b1"), NodePath("../ha6-c1a1-pr5"), NodePath("../ha7-e-pr4"), NodePath("../ol1-h"), NodePath("../or1-h"), NodePath("../c2a1-h2")]
+room = "ha"
+stepstooffice = 2
 
-[node name="h1" type="Marker3D" parent="steps" unique_id=1784686260 node_paths=PackedStringArray("neighs")]
+[node name="ha1" type="Marker3D" parent="steps" unique_id=1784686260 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.990467, 0, 6.3631754)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../h2-c2a1"), NodePath("../h3"), NodePath("../h4-p1"), NodePath("../h5-b1"), NodePath("../h6-c1a1-pr5"), NodePath("../h7-e-pr4"), NodePath("../or1-h"), NodePath("../ol1-h")]
-stepstooffice = -1
+neighs = [NodePath("../ha2-c2a1"), NodePath("../ha3"), NodePath("../h4-p1"), NodePath("../ha5-b1"), NodePath("../ha6-c1a1-pr5"), NodePath("../ha7-e-pr4"), NodePath("../or1-h"), NodePath("../ol1-h")]
+room = "ha"
+stepstooffice = 2
 
 [node name="or1-h" type="Marker3D" parent="steps" unique_id=2005838910 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.970573, 0, 0.3840351)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../or2")]
+neighs = [NodePath("../or2"), NodePath("../ha7-e-pr4"), NodePath("../ha6-c1a1-pr5"), NodePath("../ha5-b1"), NodePath("../ha3"), NodePath("../ha2-c2a1"), NodePath("../ha1")]
+room = "or"
 stepstooffice = 1
 
 [node name="ol1-h" type="Marker3D" parent="steps" unique_id=1401227862 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.513166, 0, 0.3840351)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../ol2")]
+neighs = [NodePath("../ol2"), NodePath("../ha7-e-pr4"), NodePath("../ha6-c1a1-pr5"), NodePath("../ha5-b1"), NodePath("../ha2-c2a1"), NodePath("../ha1")]
+room = "ol"
 stepstooffice = 1
 
 [node name="ol2" type="Marker3D" parent="steps" unique_id=1507863048 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.513166, 0, -3.0326157)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../ol1-h")]
+room = "ol"
 
 [node name="or2" type="Marker3D" parent="steps" unique_id=623239081 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.931747, 0, -2.5667095)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../or1-h")]
+neighs = [NodePath("../or1-h"), NodePath("../ha3")]
+room = "or"
 
-[node name="p1-h4" type="Marker3D" parent="steps" unique_id=1218445329 node_paths=PackedStringArray("neighs")]
+[node name="pa1-h4" type="Marker3D" parent="steps" unique_id=1218445329 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.42669, 0, -2.667315)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../p2"), NodePath("../p3"), NodePath("../h4-p1")]
-stepstooffice = -1
+neighs = [NodePath("../pa2"), NodePath("../pa3"), NodePath("../h4-p1")]
+room = "pa"
+stepstooffice = 3
 
-[node name="p2" type="Marker3D" parent="steps" unique_id=686253502 node_paths=PackedStringArray("neighs")]
+[node name="pa2" type="Marker3D" parent="steps" unique_id=686253502 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.923187, 0, -5.7629766)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../p3"), NodePath("../p1-h4")]
-stepstooffice = -1
+neighs = [NodePath("../pa3"), NodePath("../pa1-h4")]
+room = "pa"
+stepstooffice = 4
 
-[node name="p3" type="Marker3D" parent="steps" unique_id=1945640942 node_paths=PackedStringArray("neighs")]
+[node name="pa3" type="Marker3D" parent="steps" unique_id=1945640942 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.654095, 0, -2.2345893)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../p2"), NodePath("../p1-h4")]
-stepstooffice = -1
+neighs = [NodePath("../pa2"), NodePath("../pa1-h4")]
+room = "pa"
+stepstooffice = 4
 
 [node name="h4-p1" type="Marker3D" parent="steps" unique_id=248958904 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.46438, 0, 0.23933911)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../p1-h4"), NodePath("../h1"), NodePath("../h2-c2a1"), NodePath("../h3"), NodePath("../h5-b1"), NodePath("../h7-e-pr4"), NodePath("../h6-c1a1-pr5")]
-stepstooffice = -1
+neighs = [NodePath("../pa1-h4"), NodePath("../ha1"), NodePath("../ha2-c2a1"), NodePath("../ha3"), NodePath("../ha5-b1"), NodePath("../ha7-e-pr4"), NodePath("../ha6-c1a1-pr5")]
+room = "h4"
+stepstooffice = 2
 
 [node name="c2a1-h2" type="Marker3D" parent="steps" unique_id=227551884 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.286875, 0, -2.848542)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../c2a2"), NodePath("../c2a3"), NodePath("../c2a4"), NodePath("../h2-c2a1")]
-stepstooffice = -1
+neighs = [NodePath("../c2a2"), NodePath("../c2a3"), NodePath("../c2a4"), NodePath("../ha2-c2a1")]
+room = "c2a"
+stepstooffice = 3
 
 [node name="c2a2" type="Marker3D" parent="steps" unique_id=1099823013 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.260353, 0, -5.605488)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../c2a3"), NodePath("../c2a4"), NodePath("../c2a5")]
-stepstooffice = -1
+neighs = [NodePath("../c2a3"), NodePath("../c2a4"), NodePath("../c2a5"), NodePath("../c2a1-h2"), NodePath("../c2a6")]
+room = "c2a"
+stepstooffice = 4
 
 [node name="c2a3" type="Marker3D" parent="steps" unique_id=1163490880 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.426643, 0, -5.429513)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c2a6"), NodePath("../c2a5"), NodePath("../c2a4"), NodePath("../c2a2"), NodePath("../c2a1-h2")]
-stepstooffice = -1
+room = "c2a"
+stepstooffice = 4
 
 [node name="c2a4" type="Marker3D" parent="steps" unique_id=1381981144 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.799504, 0, -2.0273225)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c2a6"), NodePath("../c2a5"), NodePath("../c2a3"), NodePath("../c2a2"), NodePath("../c2a1-h2")]
-stepstooffice = -1
+room = "c2a"
+stepstooffice = 4
 
 [node name="c2a5" type="Marker3D" parent="steps" unique_id=1248313761 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.54396, 0, 1.3162088)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c2a6"), NodePath("../c2a4"), NodePath("../c2a3"), NodePath("../c2a2")]
-stepstooffice = -1
+room = "c2a"
+stepstooffice = 5
 
 [node name="c2a6" type="Marker3D" parent="steps" unique_id=1689546295 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.44194, 0, 3.134621)
 script = ExtResource("36_e6j0s")
-neighs = [NodePath("../c2a5"), NodePath("../c2a4"), NodePath("../c2a3"), NodePath("../c2a2")]
-stepstooffice = -1
+neighs = [NodePath("../c2a5"), NodePath("../c2a4"), NodePath("../c2a3"), NodePath("../c2a2"), NodePath("../c2b1-c2a6")]
+room = "c2a"
+stepstooffice = 5
 
 [node name="c2b1-c2a6" type="Marker3D" parent="steps" unique_id=703909509 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.44194, 0, 7.1346207)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c2b2"), NodePath("../c2a6")]
-stepstooffice = -1
+room = "c2b"
+stepstooffice = 6
 
 [node name="c2b2" type="Marker3D" parent="steps" unique_id=592876269 node_paths=PackedStringArray("neighs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.397312, 0, 6.2547445)
 script = ExtResource("36_e6j0s")
 neighs = [NodePath("../c2b1-c2a6")]
-stepstooffice = -1
+room = "c2b"
+stepstooffice = 7
 
 [connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
 [connection signal="pressed" from="plr/CanvasLayer/Button" to="plr" method="_on_button_pressed"]
