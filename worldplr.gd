@@ -27,7 +27,8 @@ func _input(event: InputEvent) -> void:
 func _physics_process(delta: float) -> void:
 	if can_move:
 		movement(delta) 
-	$Camera3D/SpotLight3D.visible = activava
+	
+	$Camera3D/SpotLight3D.visible = activava and Input.is_action_pressed("flash")
 	move_and_slide()
 
 func movement(del):

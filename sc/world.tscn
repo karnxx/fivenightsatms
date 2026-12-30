@@ -34,6 +34,7 @@
 [ext_resource type="Texture2D" uid="uid://cm7aabaoblsy0" path="res://newfulmap/fnamfullmap_floor.png" id="33_u8byj"]
 [ext_resource type="Script" uid="uid://cowvlhyi8y5md" path="res://sc/door.gd" id="33_xbfya"]
 [ext_resource type="Texture2D" uid="uid://bfw03hqli6kmh" path="res://door/door_door.png" id="34_e6j0s"]
+[ext_resource type="AudioStream" uid="uid://m1oeddfapbwd" path="res://audioclip-1798621730000-3560.mp3" id="35_xbfya"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_u84eb"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1813,6 +1814,12 @@ shape = SubResource("ConcavePolygonShape3D_4vpnj")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="nishanth_scare" unique_id=269405677]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.167923, 0.8779297, -6.1873846)
 shape = SubResource("BoxShape3D_ifeun")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="nishanth_scare" unique_id=1103173254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.169724, 3.4736328, -6.2101383)
+stream = ExtResource("35_xbfya")
+volume_db = 70.675
+bus = &"nish_start"
 
 [node name="NISHANTH" type="Sprite3D" parent="." unique_id=1259055713]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1.3540963, 0, -1, 0, -4.371139e-08, 24.377083, 4.074831, -6.279084)

@@ -50,12 +50,14 @@ func _process(delta: float) -> void:
 					switchworldmode(false)
 			if ray.get_collider().name == 'generator':
 				if Input.is_action_pressed("ui_accept"):
+					dada.charginggen = true
 					worldplr.can_move = false
 					dada.busy = true
 					dada.current_pwr = minf(dada.current_pwr + (delta * 10), 100)
 				elif Input.is_action_just_released("ui_accept") or dada.nishactive:
 					dada.busy = false
 					worldplr.can_move = true
+					dada.charginggen = false
 	else:
 		$CanvasLayer/cursor.visible = false
 		$CanvasLayer/Panel.visible = true

@@ -36,6 +36,8 @@ var worldplr
 
 var busy = false
 
+var charginggen = false
+
 func _ready() -> void:
 	plr = get_node('plr')
 	worldplr = get_node('worldplr')
@@ -105,6 +107,10 @@ func _on_nishanth_scare_body_exited(body: Node3D) -> void:
 func get_nishanthed():
 	if nishactive or !plrcanbenishanthed:
 		return
+	$nishanth_scare/AudioStreamPlayer3D.play()
+	var twen = create_tween()
+	twen.tween_property(worldplr.get_node('Camera3D'), "fov", 65, 0.5)
+	await get_tree().create_timer(0.9).timeout
 	nishactive = true
 	busy = true
 	nishpos = worldplr.global_position
@@ -114,7 +120,7 @@ func get_nishanthed():
 func nish_proc():
 	if not nishactive:
 		return
-	if worldplr.global_position != nishpos:
+	if worldplr.global_position != nishpos or charginggen:
 		nishkill()
 
 func nishkill():
@@ -122,9 +128,9 @@ func nishkill():
 	busy = false
 	var nishpng = preload("res://nishant.tscn").instantiate()
 	$plr/CanvasLayer.add_child(nishpng)
-	
 
 func stopnish():
 	nishactive = false
 	busy = false
-	
+	var twen = create_tween()
+	twen.tween_property(worldplr.get_node('Camera3D'), "fov", 75, 0.5)
