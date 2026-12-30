@@ -38,6 +38,9 @@ var busy = false
 
 var charginggen = false
 
+var ondooright
+var ondoorleft
+
 func _ready() -> void:
 	plr = get_node('plr')
 	worldplr = get_node('worldplr')
@@ -57,7 +60,31 @@ func _process(delta: float) -> void:
 		rightlight = false
 	
 	
+	
 	nish_proc()
+
+func animenter(who, side, pos):
+	if who.name == "ISHAN":
+		if side == "l":
+				if pos == 0:
+					$animpos/ishanl0.show()
+				elif pos == 1:
+					$animpos/ishanl0.hide()
+					$animpos/ishanl1.show()
+					who.canscare = true
+					get_tree().create_timer(5).timeout.connect(scare.bind(who))
+		if side == "r":
+				if pos == 0:
+					$animpos/ishanr0.show()
+				elif pos == 1:
+					$animpos/ishanr0.hide()
+					$animpos/ishanr1.show()
+					who.canscare = true
+					get_tree().create_timer(5).timeout.connect(scare.bind(who))
+
+func scare(who):
+	if !who.canscare:
+		return
 
 func doortoggle(which):
 	if current_pwr <= 0:

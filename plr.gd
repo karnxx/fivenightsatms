@@ -85,7 +85,7 @@ func camaccel():
 			curaccel =  -((get_viewport().get_mouse_position().x - (get_viewport().get_visible_rect().size.x/2))/(get_viewport().get_visible_rect().size.x/2)) * maxxcaccel
 		else:
 			curaccel = 0
-	print(curaccel)
+
 
 func cam_upds(delta):
 	if activava:
