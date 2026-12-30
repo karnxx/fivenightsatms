@@ -59,6 +59,16 @@ func _process(delta: float) -> void:
 
 func doortoggle(which):
 	if current_pwr <= 0:
+		if which == 'l':
+			if leftdoor == false:
+				leftdoor = true
+				$AnimationPlayer.play("left_door_open")
+				powerlvldeplete -= 1
+		elif which == 'r':
+			if rightdoor == false:
+				rightdoor = true
+				$AnimationPlayer.play("right_door_open")
+				powerlvldeplete -= 1
 		return
 	if which == 'l':
 		if leftdoor == false:
@@ -93,9 +103,12 @@ func _on_nishanth_scare_body_exited(body: Node3D) -> void:
 		plrcanbenishanthed = false
 
 func get_nishanthed():
+	if nishactive or !plrcanbenishanthed:
+		return
 	nishactive = true
 	busy = true
 	nishpos = worldplr.global_position
+	
 	get_tree().create_timer(4).timeout.connect(stopnish)
 
 func nish_proc():
@@ -107,6 +120,9 @@ func nish_proc():
 func nishkill():
 	nishactive = false
 	busy = false
+	var nishpng = preload("res://nishant.tscn").instantiate()
+	$plr/CanvasLayer.add_child(nishpng)
+	
 
 func stopnish():
 	nishactive = false

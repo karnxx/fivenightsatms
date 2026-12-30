@@ -1814,6 +1814,16 @@ shape = SubResource("ConcavePolygonShape3D_4vpnj")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.167923, 0.8779297, -6.1873846)
 shape = SubResource("BoxShape3D_ifeun")
 
+[node name="NISHANTH" type="Sprite3D" parent="." unique_id=1259055713]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1.3540963, 0, -1, 0, -4.371139e-08, 24.377083, 4.074831, -6.279084)
+texture = ExtResource("15_p04tk")
+
+[node name="gen" type="Marker3D" parent="." unique_id=971406946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.156, 1, -6.251)
+
+[node name="exit" type="Marker3D" parent="." unique_id=837791758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.010006, 1, -6.251)
+
 [connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
 [connection signal="pressed" from="plr/CanvasLayer/Button" to="plr" method="_on_button_pressed"]
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
