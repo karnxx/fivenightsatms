@@ -5,7 +5,7 @@ var mood = 0.3
 
 @export var spawnmark : Marker3D
 
-var flashsh
+var flashsh = 0
 
 var currentroom
 
@@ -16,6 +16,8 @@ var targetroom
 var isatk = false
 
 var canscare = false
+
+var lastmark
 
 func _ready() -> void:
 	global_position = spawnmark.global_position
@@ -69,6 +71,11 @@ func inimove():
 func attack(side):
 	isatk = true
 
+func _process(delta: float) -> void:
+	if get_parent().plr.cammode == true:
+		$Sprite3D.billboard = BaseMaterial3D.BillboardMode.BILLBOARD_FIXED_Y
+	else:
+		$Sprite3D.billboard = BaseMaterial3D.BillboardMode.BILLBOARD_DISABLED
 
 func selstep():
 	var first = {}
@@ -90,6 +97,7 @@ func selstep():
 	return current_spot
 
 func move(mrakak):
+	lastmark = current_spot
 	var twen = create_tween()
 	twen.tween_property(self, "global_position", mrakak.global_position, (global_position.distance_to(mrakak.global_position))/sped)
 	var dir = mrakak.global_position - global_position
@@ -100,5 +108,6 @@ func move(mrakak):
 	$Timer.start()
 
 func _on_body_body_entered(body: Node3D) -> void:
-	if body.name == "plr":
-		pass
+	if body.name == "worldplr":
+		canscare = true
+		get_parent().scare(self)

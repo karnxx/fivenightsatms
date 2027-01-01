@@ -38,6 +38,7 @@
 [ext_resource type="Script" uid="uid://cubnav0561q67" path="res://sc/marker_3d.gd" id="36_e6j0s"]
 [ext_resource type="Script" uid="uid://dx5fkat62kk7k" path="res://sc/steps.gd" id="36_l01pn"]
 [ext_resource type="PackedScene" uid="uid://bfn6an0dgydmg" path="res://sc/ishan.tscn" id="38_mao5f"]
+[ext_resource type="Texture2D" uid="uid://bi8k0u6cxhxbn" path="res://image.png" id="39_4vpnj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_u84eb"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1281,9 +1282,9 @@ cam = NodePath("../../../../camerasys/6")
 [node name="TextureRect" type="TextureRect" parent="plr/CanvasLayer/Panel2" unique_id=1199568318]
 layout_mode = 0
 offset_left = 585.0467
-offset_top = 8.411209
-offset_right = 2057.0466
-offset_bottom = 1076.4113
+offset_top = 4.5288343
+offset_right = 2064.3035
+offset_bottom = 1072.5288
 rotation = 1.5707964
 scale = Vector2(0.535, 0.535)
 mouse_filter = 2
@@ -2132,28 +2133,55 @@ spawnmark = NodePath("../steps/pr3")
 [node name="animpos" type="Node3D" parent="." unique_id=1243056986]
 
 [node name="ishanl0" type="Sprite3D" parent="animpos" unique_id=2030704409]
-transform = Transform3D(0.99048847, 0, 0.1375957, 0, 1, 0, -0.1375957, 0, 0.99048847, -1.5627439, 1.0003546, -2.2121582)
+transform = Transform3D(0.11885861, 0, 0.016511483, 0, 0.12, 0, -0.016511483, 0, 0.11885861, -1.5627439, 1.0003546, -2.2121582)
 visible = false
+shaded = true
 texture_filter = 0
-texture = ExtResource("15_p04tk")
+texture = ExtResource("39_4vpnj")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="animpos/ishanl0" unique_id=491453163]
+transform = Transform3D(8.333334, 0, -5.9604645e-07, 0, 8.333334, 0, 5.9604645e-07, 0, 8.333334, -0.3783369, 3.3309946, 2.723486)
+visible = false
+light_energy = 0.6
+omni_range = 0.7589928
 
 [node name="ishanl1" type="Sprite3D" parent="animpos" unique_id=474805496]
-transform = Transform3D(0.99048847, 0, 0.1375957, 0, 1, 0, -0.1375957, 0, 0.99048847, -1.6103208, 1.0003546, -0.9844971)
+transform = Transform3D(0.10437141, 0, 0.05921662, 0, 0.12, 0, -0.05921662, 0, 0.10437141, -1.3492124, 1.0003546, -0.9663086)
 visible = false
+shaded = true
 texture_filter = 0
-texture = ExtResource("15_p04tk")
+texture = ExtResource("39_4vpnj")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="animpos/ishanl1" unique_id=1507863614]
+transform = Transform3D(8.333334, 0, -5.9604645e-07, 0, 8.333334, 0, 5.9604645e-07, 0, 8.333334, -0.3783369, 3.3309946, 2.723486)
+visible = false
+light_energy = 0.6
+omni_range = 0.7589928
 
 [node name="ishanr0" type="Sprite3D" parent="animpos" unique_id=1157336889]
-transform = Transform3D(-0.73550344, 0, 0.677521, 0, 1, 0, -0.677521, 0, -0.73550344, 1.5650332, 1.0003546, -2.286255)
+transform = Transform3D(-0.08826042, 0, 0.08130251, 0, 0.12, 0, -0.08130251, 0, -0.08826042, 1.5650332, 1.0003546, -2.286255)
 visible = false
+shaded = true
 texture_filter = 0
-texture = ExtResource("15_p04tk")
+texture = ExtResource("39_4vpnj")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="animpos/ishanr0" unique_id=236154414]
+transform = Transform3D(8.333333, 0, -4.7683716e-07, 0, 8.333334, 0, 4.7683716e-07, 0, 8.333333, -0.7676792, 3.2714853, -1.2441082)
+visible = false
+light_energy = 0.6
+omni_range = 0.7589928
 
 [node name="ishanr1" type="Sprite3D" parent="animpos" unique_id=226975805]
-transform = Transform3D(-0.9783478, 0, 0.2069677, 0, 1, 0, -0.2069677, 0, -0.9783478, 1.5955508, 1.0003546, -0.9844971)
-visible = false
+transform = Transform3D(-0.08609997, 0, 0.083587065, 0, 0.11999999, 0, -0.083587065, 0, -0.08609997, 1.6072085, 1.0003546, -1.1911621)
+shaded = true
 texture_filter = 0
-texture = ExtResource("15_p04tk")
+texture = ExtResource("39_4vpnj")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="animpos/ishanr1" unique_id=476889327]
+transform = Transform3D(8.333334, 0, -1.0728836e-06, 0, 8.333333, 0, 1.0728836e-06, 0, 8.333334, -0.6872978, 2.740734, -1.3494225)
+visible = false
+light_energy = 0.6
+omni_range = 0.74387187
 
 [connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
 [connection signal="pressed" from="plr/CanvasLayer/Button" to="plr" method="_on_button_pressed"]
