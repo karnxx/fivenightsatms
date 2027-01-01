@@ -33,3 +33,5 @@ spot_angle = 34.23866
 
 [node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=280526652]
 target_position = Vector3(0, 0, -3)
+collision_mask = 9
+collide_with_areas = true

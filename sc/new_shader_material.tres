@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://rerw385y3gm5"]
+
+[ext_resource type="Shader" uid="uid://bi84gfhnl1b6g" path="res://nishant.gdshader" id="1_5ggsy"]
+
+[resource]
+shader = ExtResource("1_5ggsy")
+shader_parameter/alpha = 1.0
+shader_parameter/inner_radius = 0.0
+shader_parameter/outer_radius = 1.0

@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cyw0gnq0mpa53"]
+
+[ext_resource type="Material" uid="uid://rerw385y3gm5" path="res://sc/new_shader_material.tres" id="1_8ploo"]
+[ext_resource type="Script" uid="uid://cc2s113e1u61a" path="res://nishant.gd" id="1_je5el"]
+[ext_resource type="Texture2D" uid="uid://ev6aysa50nbl" path="res://2b047c9a-d9d5-4e6c-ae6c-91e49e232e3f.png" id="1_vr0oo"]
+
+[node name="ishanscare" type="TextureRect" unique_id=314455163]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -572.0
+offset_top = -550.0
+offset_right = 813.09314
+offset_bottom = 1012.7329
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.805, 0.805)
+texture = ExtResource("1_vr0oo")
+script = ExtResource("1_je5el")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1029297562]
+material = ExtResource("1_8ploo")
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.632
+anchor_top = -0.004
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 337.49072
+offset_top = -31.771091
+offset_right = 573.9132
+offset_bottom = -159.00623
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="sound" type="AudioStreamPlayer" parent="." unique_id=1097619151]
+bus = &"nish_jump"

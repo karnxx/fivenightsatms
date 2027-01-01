@@ -1,23 +1,39 @@
 [gd_scene format=3 uid="uid://bfn6an0dgydmg"]
 
 [ext_resource type="Script" uid="uid://dcglp3kexnk82" path="res://sc/ishan.gd" id="1_5ax3a"]
-[ext_resource type="Texture2D" uid="uid://bi7f1ucqdyid2" path="res://icon.svg" id="2_jr64i"]
+[ext_resource type="Texture2D" uid="uid://bi8k0u6cxhxbn" path="res://image.png" id="2_jr64i"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_ifeun"]
-radius = 2.942509
+radius = 0.7546759
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1x3kl"]
+radius = 0.32693008
 
 [node name="ISHAN" type="Node3D" unique_id=880107072]
 script = ExtResource("1_5ax3a")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1207403706]
+transform = Transform3D(0.11, 0, 0, 0, 0.11, 0, 0, 0, 0.11, 0, -0.12358892, 0)
 texture = ExtResource("2_jr64i")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=521844281]
+[node name="body" type="Area3D" parent="." unique_id=521844281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15654618, 0)
+collision_layer = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=75699982]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="body" unique_id=75699982]
 shape = SubResource("SphereShape3D_ifeun")
+
+[node name="head" type="Area3D" parent="." unique_id=2116390255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04996991, 0)
+collision_layer = 8
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="head" unique_id=440912570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45232898, 0)
+shape = SubResource("SphereShape3D_1x3kl")
 
 [node name="Timer" type="Timer" parent="." unique_id=764824701]
 one_shot = true
 
+[connection signal="body_entered" from="body" to="." method="_on_body_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="inimove"]

@@ -1355,6 +1355,7 @@ mangle = -40.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/1A" unique_id=1893218588]
+visible = false
 light_energy = 17.12
 light_indirect_energy = 8.949
 light_volumetric_fog_energy = 2.732
@@ -1377,6 +1378,7 @@ mangle = -20.0
 plangle = 47.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/1B" unique_id=1585006484]
+visible = false
 light_energy = 2.446
 light_indirect_energy = 15.85
 spot_range = 4.797
@@ -1396,6 +1398,7 @@ mangle = -20.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/2A" unique_id=873461327]
+visible = false
 light_energy = 24.675
 spot_range = 140.777
 spot_attenuation = -1.41
@@ -1415,6 +1418,7 @@ mangle = -20.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/3A" unique_id=2074023466]
+visible = false
 light_energy = 24.675
 spot_range = 140.777
 spot_attenuation = -1.41
@@ -1434,6 +1438,7 @@ mangle = -20.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/3B" unique_id=242857867]
+visible = false
 light_energy = 24.675
 spot_range = 140.777
 spot_attenuation = -1.41
@@ -1453,6 +1458,7 @@ mangle = -20.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/2B" unique_id=1194962109]
+visible = false
 light_energy = 24.675
 spot_range = 140.777
 spot_attenuation = -1.41
@@ -1472,6 +1478,7 @@ mangle = -20.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4A" unique_id=34946487]
+visible = false
 light_energy = 24.675
 spot_range = 140.777
 spot_attenuation = -1.41
@@ -1484,27 +1491,8 @@ transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0
 [node name="Cube_002" parent="camerasys/4A/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1072755085, 500280541) index="1" unique_id=1506754675]
 transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
 
-[node name="4B" type="Camera3D" parent="camerasys" unique_id=1405886037]
-transform = Transform3D(-0.83511215, -0.26001558, 0.484747, -0.018421635, 0.8939557, 0.4477764, -0.5497712, 0.36501366, -0.7513432, 44.353054, 2.0150452, 3.8992157)
-script = ExtResource("23_3c2dk")
-mangle = -20.0
-plangle = 20.0
-
-[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4B" unique_id=1301375262]
-light_energy = 24.675
-spot_range = 140.777
-spot_attenuation = -1.41
-spot_angle = 44.8
-spot_angle_attenuation = 21.856613
-
-[node name="Sketchfab_Scene" parent="camerasys/4B" unique_id=39565239 instance=ExtResource("8_05lvh")]
-transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
-
-[node name="Cube_002" parent="camerasys/4B/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(39565239, 500280541) index="1" unique_id=1506754675]
-transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
-
 [node name="5" type="Camera3D" parent="camerasys" unique_id=1746333169]
-transform = Transform3D(0.7757608, 0.2953141, -0.5576601, -0.01842166, 0.8939558, 0.44777635, 0.63075817, -0.33709428, 0.69893605, 19.607426, 2.0150452, 17.865793)
+transform = Transform3D(0.7757609, 0.29531404, -0.55766004, -0.01842162, 0.8939559, 0.4477763, 0.6307581, -0.33709434, 0.6989361, 19.60743, 2.0150452, 17.865791)
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
@@ -1522,6 +1510,26 @@ transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0
 [node name="Cube_002" parent="camerasys/5/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(1246179110, 500280541) index="1" unique_id=1506754675]
 transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
 
+[node name="4B" type="Camera3D" parent="camerasys" unique_id=1405886037]
+transform = Transform3D(-0.83511215, -0.26001558, 0.484747, -0.018421635, 0.8939557, 0.4477764, -0.5497712, 0.36501366, -0.7513432, 44.353054, 2.0150452, 3.8992157)
+script = ExtResource("23_3c2dk")
+mangle = -20.0
+plangle = 20.0
+
+[node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4B" unique_id=1301375262]
+visible = false
+light_energy = 24.675
+spot_range = 140.777
+spot_attenuation = -1.41
+spot_angle = 44.8
+spot_angle_attenuation = 21.856613
+
+[node name="Sketchfab_Scene" parent="camerasys/4B" unique_id=39565239 instance=ExtResource("8_05lvh")]
+transform = Transform3D(0.042373687, -0.0011052937, -0.04246469, -0.018323094, 0.05363736, -0.019679932, 0.038324088, 0.026866592, 0.03754268, 0.0016899109, -0.082035065, -0.041090965)
+
+[node name="Cube_002" parent="camerasys/4B/Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode" parent_id_path=PackedInt32Array(39565239, 500280541) index="1" unique_id=1506754675]
+transform = Transform3D(11.464983, -9.188724, -4.187543, 9.009068e-07, -6.335641, 13.902294, -10.097928, -10.4326935, -4.754452, 45.32422, 197.3872, 92.45874)
+
 [node name="6" type="Camera3D" parent="camerasys" unique_id=496881045]
 transform = Transform3D(-0.78779334, -0.2887513, 0.5440629, -0.018421667, 0.8939558, 0.4477763, -0.6156641, 0.3427327, -0.7095719, 34.526333, 2.0150452, -6.349962)
 script = ExtResource("23_3c2dk")
@@ -1529,6 +1537,7 @@ mangle = -20.0
 plangle = 20.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/6" unique_id=182003844]
+visible = false
 light_energy = 24.675
 spot_range = 140.777
 spot_attenuation = -1.41
@@ -2160,7 +2169,7 @@ texture = ExtResource("15_p04tk")
 [editable path="camerasys/3B/Sketchfab_Scene"]
 [editable path="camerasys/2B/Sketchfab_Scene"]
 [editable path="camerasys/4A/Sketchfab_Scene"]
-[editable path="camerasys/4B/Sketchfab_Scene"]
 [editable path="camerasys/5/Sketchfab_Scene"]
+[editable path="camerasys/4B/Sketchfab_Scene"]
 [editable path="camerasys/6/Sketchfab_Scene"]
 [editable path="untitled2/monitors"]

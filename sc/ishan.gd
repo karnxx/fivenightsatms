@@ -17,9 +17,6 @@ var isatk = false
 
 var canscare = false
 
-func _process(delta: float) -> void:
-	print(currentroom)
-
 func _ready() -> void:
 	global_position = spawnmark.global_position
 	current_spot = spawnmark
@@ -101,3 +98,7 @@ func move(mrakak):
 	current_spot = mrakak
 	currentroom = mrakak.room
 	$Timer.start()
+
+func _on_body_body_entered(body: Node3D) -> void:
+	if body.name == "plr":
+		pass
