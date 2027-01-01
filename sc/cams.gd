@@ -6,10 +6,14 @@ var camcurrot
 
 var angle = 0.0
 
+var outtaorder = false
+
 @export var mangle : float
 @export var plangle : float
 
 @onready var cube = $Sketchfab_Scene/Sketchfab_model/eee178455bf643b4be579c44662c1a71_fbx/RootNode/Cube_002
+
+@export var room : String
 
 var offset = 0.0
 
@@ -22,6 +26,10 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if get_parent().get_parent().plrmoncam == self:
 		activee = true
+		if outtaorder and get_parent().get_parent().plr.cammode == true:
+			get_parent().get_parent().plr.get_node('CanvasLayer/outoforder').visible = true
+		else:
+			get_parent().get_parent().plr.get_node('CanvasLayer/outoforder').visible = false
 	else:
 		activee = false
 	if get_parent().get_parent().get_node('plr').cammode == false:

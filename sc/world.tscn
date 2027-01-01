@@ -16,7 +16,9 @@
 [ext_resource type="Script" uid="uid://b7hq6d7oy5lyq" path="res://sc/label.gd" id="8_74hf2"]
 [ext_resource type="Texture2D" uid="uid://1qq6f2bknyga" path="res://office/untitled_Body12.png" id="8_232hu"]
 [ext_resource type="Texture2D" uid="uid://qhsck60ntivb" path="res://office/untitled_Body15.png" id="9_p04tk"]
+[ext_resource type="FontFile" uid="uid://c2hw0xgjxb8un" path="res://BitcountGridDouble-VariableFont_CRSV,ELSH,ELXP,slnt,wght.ttf" id="10_p01vl"]
 [ext_resource type="Texture2D" uid="uid://ba63rvy45kitc" path="res://office/untitled_Body14.png" id="10_pnps5"]
+[ext_resource type="FontFile" uid="uid://dnqu2n6122qd2" path="res://Jersey15-Regular.ttf" id="11_4jiv3"]
 [ext_resource type="Texture2D" uid="uid://futosoc27jvu" path="res://corridoor/CORRIDOOR_Body16.png" id="11_mev1p"]
 [ext_resource type="PackedScene" uid="uid://r45bexrpgah5" path="res://monitor/monitors.glb" id="11_q0sqe"]
 [ext_resource type="PackedScene" uid="uid://cj7xqpltngqx3" path="res://paper/source/CrumpledPaper.glb" id="12_4xyih"]
@@ -92,6 +94,21 @@ border_width_top = 10
 border_width_right = 10
 border_width_bottom = 10
 border_color = Color(0.5211406, 0.52114064, 0.5211403, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ifeun"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xade8"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_udfvw"]
 resource_name = "Material.006"
@@ -1065,15 +1082,16 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="Panel2" type="Panel" parent="plr/CanvasLayer" unique_id=929454355]
+z_index = 3
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -569.0
-offset_top = -765.0
-offset_right = 34.214966
-offset_bottom = 48.841187
+offset_left = -588.0
+offset_top = -780.0
+offset_right = 15.214966
+offset_bottom = 33.841187
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(0.935, 0.935)
@@ -1312,6 +1330,7 @@ theme_override_font_sizes/font_size = 21
 text = "YOU"
 
 [node name="Button" type="Button" parent="plr/CanvasLayer" unique_id=113479662]
+z_index = 4
 offset_left = 101.0
 offset_top = 879.0
 offset_right = 311.0
@@ -1335,6 +1354,72 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture = ExtResource("27_k125o")
 
+[node name="border" type="Panel" parent="plr/CanvasLayer" unique_id=1050142004]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 26.0
+offset_right = -23.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ifeun")
+
+[node name="outoforder" type="Panel" parent="plr/CanvasLayer" unique_id=1707421668]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 26.0
+offset_right = -23.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xade8")
+
+[node name="Label" type="Label" parent="plr/CanvasLayer/outoforder" unique_id=765770905]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -912.5
+offset_top = -211.0
+offset_right = 42.5
+offset_bottom = 218.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9333264, 4.813075e-06, 9.62615e-07, 1)
+theme_override_fonts/font = ExtResource("10_p01vl")
+theme_override_font_sizes/font_size = 177
+text = "NO SIGNAL
+"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="plr/CanvasLayer/outoforder" unique_id=1358802137]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -910.5
+offset_top = -42.0
+offset_right = -78.5
+offset_bottom = 161.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("11_4jiv3")
+theme_override_font_sizes/font_size = 87
+text = "THIS CAMERA IS OUT OF ORDER"
+autowrap_mode = 3
+
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=85250151]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.987, -1.127)
 light_color = Color(1, 0.6431373, 0.59607846, 1)
@@ -1354,6 +1439,7 @@ transform = Transform3D(-0.81625706, -0.23085384, 0.5295574, -0.06132616, 0.9461
 script = ExtResource("23_3c2dk")
 mangle = -40.0
 plangle = 20.0
+room = "ol"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/1A" unique_id=1893218588]
 visible = false
@@ -1377,6 +1463,7 @@ fov = 69.754814
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 47.0
+room = "or"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/1B" unique_id=1585006484]
 visible = false
@@ -1397,6 +1484,7 @@ transform = Transform3D(-0.6464046, 0.3310188, -0.68745005, -0.018421551, 0.8939
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "ha"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/2A" unique_id=873461327]
 visible = false
@@ -1417,6 +1505,7 @@ transform = Transform3D(-0.6464046, 0.33101884, -0.6874501, -0.018421551, 0.8939
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "c2a"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/3A" unique_id=2074023466]
 visible = false
@@ -1437,6 +1526,7 @@ transform = Transform3D(0.602459, -0.347494, 0.7185339, -0.018421602, 0.8939557,
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "c2b"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/3B" unique_id=242857867]
 visible = false
@@ -1457,6 +1547,7 @@ transform = Transform3D(0.602459, -0.3474941, 0.718534, -0.018421602, 0.89395577
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "ha"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/2B" unique_id=1194962109]
 visible = false
@@ -1477,6 +1568,7 @@ transform = Transform3D(-0.6966441, 0.30976915, -0.6470936, -0.018421594, 0.8939
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "c1a"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4A" unique_id=34946487]
 visible = false
@@ -1497,6 +1589,7 @@ transform = Transform3D(0.7757609, 0.29531404, -0.55766004, -0.01842162, 0.89395
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "pr"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/5" unique_id=1894484550]
 light_energy = 24.675
@@ -1516,6 +1609,7 @@ transform = Transform3D(-0.83511215, -0.26001558, 0.484747, -0.018421635, 0.8939
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "c1b"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/4B" unique_id=1301375262]
 visible = false
@@ -1536,6 +1630,7 @@ transform = Transform3D(-0.78779334, -0.2887513, 0.5440629, -0.018421667, 0.8939
 script = ExtResource("23_3c2dk")
 mangle = -20.0
 plangle = 20.0
+room = "pa"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="camerasys/6" unique_id=182003844]
 visible = false
@@ -2173,6 +2268,7 @@ omni_range = 0.7589928
 
 [node name="ishanr1" type="Sprite3D" parent="animpos" unique_id=226975805]
 transform = Transform3D(-0.08609997, 0, 0.083587065, 0, 0.11999999, 0, -0.083587065, 0, -0.08609997, 1.6072085, 1.0003546, -1.1911621)
+visible = false
 shaded = true
 texture_filter = 0
 texture = ExtResource("39_4vpnj")
@@ -2186,6 +2282,8 @@ omni_range = 0.74387187
 [connection signal="mouse_entered" from="plr/CanvasLayer/Panel" to="plr" method="_on_panel_mouse_entered"]
 [connection signal="pressed" from="plr/CanvasLayer/Button" to="plr" method="_on_button_pressed"]
 [connection signal="timeout" from="SpotLight3D/Timer" to="SpotLight3D" method="_on_timer_timeout"]
+[connection signal="visibility_changed" from="SpotLight3D2" to="." method="_on_spot_light_3d_2_visibility_changed"]
+[connection signal="visibility_changed" from="SpotLight3D3" to="." method="_on_spot_light_3d_3_visibility_changed"]
 [connection signal="body_entered" from="nishanth_scare" to="." method="_on_nishanth_scare_body_entered"]
 [connection signal="body_exited" from="nishanth_scare" to="." method="_on_nishanth_scare_body_exited"]
 

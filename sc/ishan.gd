@@ -19,6 +19,10 @@ var canscare = false
 
 var lastmark
 
+var lastflas 
+
+var side
+
 func _ready() -> void:
 	global_position = spawnmark.global_position
 	current_spot = spawnmark
@@ -34,10 +38,12 @@ func inimove():
 		if String(current_spot.name).right(1) == "2":
 			get_parent().animenter(self,String(currentroom).left(2).right(1), 1)
 			isatk = true
+			side = String(currentroom).left(2).right(1)
 			return
 		else:
 			move(get_parent().get_node('steps').get_node(String(currentroom).left(2) + "2"))
 			get_parent().animenter(self,String(currentroom).left(2).right(1), 0)
+			side = String(currentroom).left(2).right(1)
 			$Timer.start(4)
 			return
 	
@@ -103,9 +109,44 @@ func move(mrakak):
 	var dir = mrakak.global_position - global_position
 	rotation.y = atan2(-dir.x, -dir.z)
 	await twen.finished
+	get_parent().camblur(currentroom)
 	current_spot = mrakak
 	currentroom = mrakak.room
+	get_parent().camblur(currentroom)
 	$Timer.start()
+	return
+
+func flas():
+	var now = Time.get_ticks_msec()/1000
+	if lastflas != null:
+		if now - lastflas > 2:
+			flashsh = 0
+	flashsh += 1
+	lastflas = now
+	if flashsh >= 10:
+		retreat()
+
+func retreat():
+	var rooms = []
+	for i in get_parent().get_node('steps').get_children():
+		if i.name.left(2) not in rooms:
+			rooms.append(i.name.left(2))
+	rooms.erase("ol")
+	rooms.erase("or")
+	rooms.erase("ha")
+	var tget = rooms.pick_random()
+	var tgetmarks = []
+	for i in get_parent().get_node('steps').get_children():
+		if i.name.left(2) == tget:
+			tgetmarks.append(i)
+	isatk = false
+	canscare = false
+	flashsh = 0
+	get_parent().animenter(self, side, -1)
+	visible = false
+	await move(tgetmarks.pick_random())
+	visible = true
+	$Timer.start
 
 func _on_body_body_entered(body: Node3D) -> void:
 	if body.name == "worldplr":

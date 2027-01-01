@@ -42,6 +42,8 @@ func _process(delta: float) -> void:
 		$CanvasLayer/ColorRect.visible = false
 		$CanvasLayer/Panel2.visible = false
 		$CanvasLayer/Button.visible = false
+		$CanvasLayer/border.visible = false
+		$CanvasLayer/outoforder.visible = false
 		$CanvasLayer/cursor.visible = true
 		var ray = worldplr.get_node("Camera3D/RayCast3D")
 		if ray.is_colliding():
@@ -59,6 +61,7 @@ func _process(delta: float) -> void:
 					worldplr.can_move = true
 					dada.charginggen = false
 	else:
+		$CanvasLayer/border.visible = true
 		$CanvasLayer/cursor.visible = false
 		$CanvasLayer/Panel.visible = true
 		$CanvasLayer/ColorRect.visible = true
@@ -70,7 +73,9 @@ func _process(delta: float) -> void:
 		dada.plrmoncam.make_current()
 	$CanvasLayer/ColorRect.visible = cammode
 	$CanvasLayer/Panel2.visible = cammode
+	$CanvasLayer/border.visible = cammode
 	cam_upds(delta)
+	worldplr.get_node('CollisionShape3D').disabled = worldmode
 
 func camaccel():
 	if activava:
@@ -85,7 +90,6 @@ func camaccel():
 			curaccel =  -((get_viewport().get_mouse_position().x - (get_viewport().get_visible_rect().size.x/2))/(get_viewport().get_visible_rect().size.x/2)) * maxxcaccel
 		else:
 			curaccel = 0
-
 
 func cam_upds(delta):
 	if activava:

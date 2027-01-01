@@ -87,6 +87,10 @@ func animenter(who, side, pos):
 					$animpos/ishanl1.show()
 					who.canscare = true
 					get_tree().create_timer(5).timeout.connect(scare.bind(who))
+				if pos == -1:
+					$animpos/ishanl1.visible = false
+					ondoorleft = null
+					leftanimpos = null
 		if side == "r":
 				ondooright = who
 				if pos == 0:
@@ -98,6 +102,10 @@ func animenter(who, side, pos):
 					$animpos/ishanr1.show()
 					who.canscare = true
 					get_tree().create_timer(5).timeout.connect(scare.bind(who))
+				if pos == -1:
+					$animpos/ishanr1.visible = false
+					ondooright = null
+					rightanimpos = null
 
 func scare(who):
 	if !who.canscare:
@@ -138,12 +146,20 @@ func doortoggle(which):
 			$AnimationPlayer.play("right_door_close")
 			powerlvldeplete += 1
 
-
-
 func _on_nishanth_scare_body_entered(body: Node3D) -> void:
 	if body.name == "worldplr":
 		plrcanbenishanthed = true
 		get_tree().create_timer(randf_range(0.5,4)).timeout.connect(get_nishanthed)
+
+func camblur(room):
+	var roms = []
+	for i in $camerasys.get_children():
+		if i.room == room:
+			i.outtaorder = true
+			roms.append(i)
+	await get_tree().create_timer(6).timeout
+	for i in roms:
+		i.outtaorder = false
 
 func _on_nishanth_scare_body_exited(body: Node3D) -> void:
 	if body.name == "worldplr":
@@ -179,3 +195,13 @@ func stopnish():
 	busy = false
 	var twen = create_tween()
 	twen.tween_property(worldplr.get_node('Camera3D'), "fov", 75, 0.5)
+
+func _on_spot_light_3d_2_visibility_changed() -> void:
+	if $SpotLight3D2.visible:
+		if ondoorleft != null and ondoorleft.name == "ISHAN":
+			ondoorleft.flas()
+
+func _on_spot_light_3d_3_visibility_changed() -> void:
+	if $SpotLight3D3.visible:
+		if ondooright != null and ondooright.name == "ISHAN":
+			ondooright.flas()
