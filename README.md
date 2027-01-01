@@ -14,3 +14,22 @@ buttons on left and right, red button toggles door while white button turns on l
 
 ### getting started
 You can play this game either on the [browser](https://fastestkyo2-real.itch.io/five-nights-at-mayukhs) or on [pc](https://fastestkyo2-real.itch.io/five-nights-at-mayukhs-pc). These links lead to the game's Itch.io page. The browser version runs on any browser but it is very laggy, the PC version only runs on windows.
+
+### controls
+check the description on itch.
+make sure your brightness is maximum. 
+in officemode:
+hover mouse left and right to move camera
+redbutton - door
+whitebutton - light
+down panel- hover to go to cams, hover again to go back, buttons in cams switch cams
+getup buyyons to enter roam mode. 
+
+roam mode:
+hold right click for light
+wasd to move
+space to interect
+for now in roam mode if you look at the white cube in office and interact it takes u back to office mode. 
+behind the office (go out left door and left again) leads you to the power room where nishanth resides. when he appears stay completely still.
+
+ishan roams the map and appears left and right. flash him repeatedly with door flashlight, or hand light (flash not implemented yet)
