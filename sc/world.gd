@@ -157,7 +157,7 @@ func camblur(room):
 		if i.room == room:
 			i.outtaorder = true
 			roms.append(i)
-	await get_tree().create_timer(6).timeout
+	await get_tree().create_timer(10).timeout
 	for i in roms:
 		i.outtaorder = false
 
