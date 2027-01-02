@@ -3,6 +3,7 @@
 [ext_resource type="Material" uid="uid://rerw385y3gm5" path="res://sc/new_shader_material.tres" id="1_8ploo"]
 [ext_resource type="Script" uid="uid://cc2s113e1u61a" path="res://nishant.gd" id="1_je5el"]
 [ext_resource type="Texture2D" uid="uid://8mogd4vxwmcu" path="res://2b047c9a-d9d5-4e6c-ae6c-91e49e232e3f-Photoroom.png" id="1_vr0oo"]
+[ext_resource type="AudioStream" uid="uid://ub83104awrn7" path="res://ishansounds/ishanscare.mp3" id="4_4wqk6"]
 
 [node name="ishanscare" type="TextureRect" unique_id=314455163]
 anchors_preset = 8
@@ -37,4 +38,7 @@ grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
 [node name="sound" type="AudioStreamPlayer" parent="." unique_id=1097619151]
-bus = &"nish_jump"
+stream = ExtResource("4_4wqk6")
+bus = &"ish_jump"
+
+[connection signal="finished" from="sound" to="." method="end"]

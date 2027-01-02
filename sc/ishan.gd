@@ -23,6 +23,10 @@ var lastflas
 
 var side
 
+enum states {roam, retrea, attk}
+
+var state 
+
 func _ready() -> void:
 	global_position = spawnmark.global_position
 	current_spot = spawnmark
@@ -39,6 +43,9 @@ func inimove():
 			get_parent().animenter(self,String(currentroom).left(2).right(1), 1)
 			isatk = true
 			side = String(currentroom).left(2).right(1)
+			var sounds = [preload("uid://d4eg6x7fjj4jx"),preload("uid://cv5pt2kmg55xv")]
+			$sounds.stream = sounds.pick_random()
+			$sounds.play()
 			return
 		else:
 			move(get_parent().get_node('steps').get_node(String(currentroom).left(2) + "2"))
@@ -74,9 +81,6 @@ func inimove():
 		mood += 0.5
 		move(selstep())
 
-func attack(side):
-	isatk = true
-
 func _process(delta: float) -> void:
 	if get_parent().plr.cammode == true:
 		$Sprite3D.billboard = BaseMaterial3D.BillboardMode.BILLBOARD_FIXED_Y
@@ -86,7 +90,7 @@ func _process(delta: float) -> void:
 func selstep():
 	var first = {}
 	var queue = []
-	
+	state = states.roam
 	for i in current_spot.neighs:
 		first[i] = i
 		queue.append(i)
@@ -94,12 +98,10 @@ func selstep():
 		var m = queue.pop_front()
 		if m.room == targetroom:
 			return first[m]
-			
 		for n in m.neighs:
 			if n != current_spot and not first.has(n):
 				first[n] = first[m]
 				queue.append(n)
-				
 	return current_spot
 
 func move(mrakak):
@@ -127,6 +129,9 @@ func flas():
 		retreat()
 
 func retreat():
+	var sounds = [preload("uid://b3ipnmfwo60cu"), preload("uid://dgr877ntbx3vg")]
+	$sounds.stream = sounds.pick_random()
+	$sounds.play()
 	var rooms = []
 	for i in get_parent().get_node('steps').get_children():
 		if i.name.left(2) not in rooms:
@@ -144,9 +149,24 @@ func retreat():
 	flashsh = 0
 	get_parent().animenter(self, side, -1)
 	visible = false
+	state = states.retrea
 	await move(tgetmarks.pick_random())
 	visible = true
 	$Timer.start
+
+func randsound():
+	$stimer.wait_time = randi_range(4,10)
+	if state == states.roam:
+		var sounds = [preload("uid://dcppi6624ffca"), preload("uid://rt12lqtsg8cf"), preload("uid://bcqu6i5bcsex1")]
+		$sounds.stream = sounds.pick_random()
+		$sounds.play()
+	if state == states.attk:
+		$sounds.stream = preload("res://ishansounds/didufinishit.mp3")
+		$sounds.play()
+	if state == states.retrea:
+		var sounds = [preload("uid://c63fvlekoxdgk"), preload("uid://s0mgbibqr0rs")]
+		$sounds.stream = sounds.pick_random()
+		$sounds.play()
 
 func _on_body_body_entered(body: Node3D) -> void:
 	if body.name == "worldplr":

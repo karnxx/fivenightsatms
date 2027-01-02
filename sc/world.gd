@@ -111,6 +111,9 @@ func scare(who):
 	if !who.canscare:
 		return
 	if who.name == "ISHAN":
+		if plr.worldmode and !plr.inworldoffice:
+			who.retreat()
+			return
 		var seen = preload("res://sc/ishanscare.tscn").instantiate()
 		plr.get_node('CanvasLayer').add_child(seen)
 

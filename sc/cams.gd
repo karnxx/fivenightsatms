@@ -32,11 +32,7 @@ func _process(_delta: float) -> void:
 			get_parent().get_parent().plr.get_node('CanvasLayer/outoforder').visible = false
 	else:
 		activee = false
-	if get_parent().get_parent().get_node('plr').cammode == false:
-		$SpotLight3D.visible = false
-	else:
-		$SpotLight3D.visible = true
-	get_node("SpotLight3D").visible = activee
+	get_node("SpotLight3D").visible = activee and get_parent().get_parent().get_node('plr').cammode
 	$Sketchfab_Scene.visible = !activee
 	$Sketchfab_Scene.global_rotation.y = camcurrot
 	cube.global_rotation.y = global_rotation.y + offset

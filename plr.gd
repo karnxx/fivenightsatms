@@ -26,6 +26,7 @@ var cammode = false:
 
 var activava
 
+var inworldoffice = false
 
 func _ready() -> void:
 	$Camera3D.make_current()
@@ -75,7 +76,6 @@ func _process(delta: float) -> void:
 	$CanvasLayer/Panel2.visible = cammode
 	$CanvasLayer/border.visible = cammode
 	cam_upds(delta)
-	worldplr.get_node('CollisionShape3D').disabled = worldmode
 
 func camaccel():
 	if activava:

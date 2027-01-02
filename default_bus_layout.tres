@@ -2,6 +2,12 @@
 
 [sub_resource type="AudioEffectReverb" id="AudioEffectReverb_j3pel"]
 resource_name = "Reverb"
+predelay_msec = 275.0
+predelay_feedback = 0.32
+room_size = 0.31
+damping = 0.28
+spread = 0.55
+dry = 0.5
 
 [sub_resource type="AudioEffectDistortion" id="AudioEffectDistortion_j3pel"]
 resource_name = "Distortion"
@@ -11,6 +17,9 @@ resource_name = "Compressor"
 ratio = 41.5
 gain = 20.0
 
+[sub_resource type="AudioEffectRecord" id="AudioEffectRecord_j3pel"]
+resource_name = "Record"
+
 [sub_resource type="AudioEffectReverb" id="AudioEffectReverb_g28q7"]
 resource_name = "Reverb"
 
@@ -19,6 +28,17 @@ resource_name = "LowPassFilter"
 
 [sub_resource type="AudioEffectEQ21" id="AudioEffectEQ21_j3pel"]
 resource_name = "EQ21"
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_n8wo2"]
+resource_name = "Reverb"
+room_size = 0.6
+damping = 0.3
+spread = 0.91
+hipass = 0.11
+wet = 0.58
+
+[sub_resource type="AudioEffectHighPassFilter" id="AudioEffectHighPassFilter_j3pel"]
+resource_name = "HighPassFilter"
 
 [resource]
 bus/1/name = &"nish_jump"
@@ -33,15 +53,37 @@ bus/1/effect/1/effect = SubResource("AudioEffectDistortion_j3pel")
 bus/1/effect/1/enabled = true
 bus/1/effect/2/effect = SubResource("AudioEffectCompressor_j3pel")
 bus/1/effect/2/enabled = true
-bus/2/name = &"nish_start"
+bus/2/name = &"ish_jump"
 bus/2/solo = false
 bus/2/mute = false
 bus/2/bypass_fx = false
 bus/2/volume_db = 0.0
 bus/2/send = &"Master"
-bus/2/effect/0/effect = SubResource("AudioEffectReverb_g28q7")
+bus/2/effect/0/effect = SubResource("AudioEffectReverb_j3pel")
 bus/2/effect/0/enabled = true
-bus/2/effect/1/effect = SubResource("AudioEffectLowPassFilter_j3pel")
+bus/2/effect/1/effect = SubResource("AudioEffectDistortion_j3pel")
 bus/2/effect/1/enabled = true
-bus/2/effect/2/effect = SubResource("AudioEffectEQ21_j3pel")
+bus/2/effect/2/effect = SubResource("AudioEffectRecord_j3pel")
 bus/2/effect/2/enabled = true
+bus/3/name = &"nish_start"
+bus/3/solo = false
+bus/3/mute = false
+bus/3/bypass_fx = false
+bus/3/volume_db = 0.0
+bus/3/send = &"Master"
+bus/3/effect/0/effect = SubResource("AudioEffectReverb_g28q7")
+bus/3/effect/0/enabled = true
+bus/3/effect/1/effect = SubResource("AudioEffectLowPassFilter_j3pel")
+bus/3/effect/1/enabled = true
+bus/3/effect/2/effect = SubResource("AudioEffectEQ21_j3pel")
+bus/3/effect/2/enabled = true
+bus/4/name = &"ish_amb"
+bus/4/solo = false
+bus/4/mute = false
+bus/4/bypass_fx = false
+bus/4/volume_db = 0.0
+bus/4/send = &"Master"
+bus/4/effect/0/effect = SubResource("AudioEffectReverb_n8wo2")
+bus/4/effect/0/enabled = true
+bus/4/effect/1/effect = SubResource("AudioEffectHighPassFilter_j3pel")
+bus/4/effect/1/enabled = true
